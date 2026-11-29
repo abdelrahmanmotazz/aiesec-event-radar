@@ -1,5 +1,5 @@
 // Auto-generated Event Radar Events Data
-window.RADAR_DATASET_VERSION = '2026-11-29_1125';
+window.RADAR_DATASET_VERSION = '2026-11-29_2200';
 window.AIESEC_INITIAL_EVENTS = [
   {
     "event_id": "ae_200030881636308",
@@ -28,11 +28,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 2,
     "clash_details": [
-      "German Practice | Meet Friends (Professional Host)",
-      "Mina Nader | Alexandria - 29 Nov",
-      "🗣️ English Speaking Practice - Professional Host!"
+      "Build an Agentic AI System: From Data to Decisions"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -73,11 +71,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 2,
     "clash_details": [
-      "The 12th HIPH International Conference AlexHealth 2026",
-      "German Practice | Meet Friends (Professional Host)",
-      "Mina Nader | Alexandria - 29 Nov"
+      "The 12th HIPH International Conference AlexHealth 2026"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -116,9 +112,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 2,
     "clash_details": [
-      "Cairo Explore Al-Hakim Mosque with Local Guide",
       "NVICinema x Animatex 90 Years of Egyptian Animation"
     ],
     "raw_caption": null,
@@ -127,132 +122,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/cairo/⊵-1st-aerobics-africa-cup-egypt-2026-live/200031159576341",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "ae_2600031129359850",
-    "title": "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
-    "source": "AllEvents",
-    "start_date": "2026-11-29T08:30:00",
-    "end_date": null,
-    "date_display": "Sun, 29 Nov • 08:30 AM + 95 more",
-    "location": "Hurghada Meet Point",
-    "city": "Hurghada",
-    "country": "Egypt",
-    "url": "https://allevents.in/hurghada/hurghada-royal-seascope-submarine-cruise-with-snorkel-stop/2600031129359850",
-    "ticket_type": "Registration / Tickets",
-    "organizer": "AllEvents Organizer",
-    "description": "",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
-      "Hurghada Dolphin World Show with Walruses and Pickup"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://allevents.in/hurghada/hurghada-royal-seascope-submarine-cruise-with-snorkel-stop/2600031129359850",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "ae_2600031129361502",
-    "title": "From El Gouna Royal Seascope Submarine with Snorkel Stop",
-    "source": "AllEvents",
-    "start_date": "2026-11-29T08:30:00",
-    "end_date": null,
-    "date_display": "Sun, 29 Nov • 08:30 AM + 95 more",
-    "location": "Hurghada Marina",
-    "city": "Hurghada",
-    "country": "Egypt",
-    "url": "https://allevents.in/hurghada/from-el-gouna-royal-seascope-submarine-with-snorkel-stop/2600031129361502",
-    "ticket_type": "Registration / Tickets",
-    "organizer": "AllEvents Organizer",
-    "description": "",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
-      "Hurghada Dolphin World Show with Walruses and Pickup"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://allevents.in/hurghada/from-el-gouna-royal-seascope-submarine-with-snorkel-stop/2600031129361502",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "ae_2600031129346519",
-    "title": "Hurghada Dolphin World Show with Walruses and Pickup",
-    "source": "AllEvents",
-    "start_date": "2026-11-29T10:30:00",
-    "end_date": null,
-    "date_display": "Sun, 29 Nov • 10:30 AM + 56 more",
-    "location": "Dolphin World Show",
-    "city": "Hurghada",
-    "country": "Egypt",
-    "url": "https://allevents.in/hurghada/hurghada-dolphin-world-show-with-walruses-and-pickup/2600031129346519",
-    "ticket_type": "Registration / Tickets",
-    "organizer": "AllEvents Organizer",
-    "description": "",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
-      "From El Gouna Royal Seascope Submarine with Snorkel Stop"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://allevents.in/hurghada/hurghada-dolphin-world-show-with-walruses-and-pickup/2600031129346519",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -286,8 +155,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 3,
     "clash_details": [
-      "Stormalong X Boom Room",
-      "Mina Nader | Egypt Tour"
+      "Mina Nader | Egypt Tour",
+      "Stormalong X Boom Room"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -295,91 +164,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://www.meetup.com/aws-sbg-at-the-egyptian-chinese-univ-nasr-city-campus/events/317598492/",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "ae_2600031129362308",
-    "title": "Cairo Explore Al-Hakim Mosque with Local Guide",
-    "source": "AllEvents",
-    "start_date": "2026-11-29T12:00:00",
-    "end_date": null,
-    "date_display": "Sun, 29 Nov • 12:00 PM + 94 more",
-    "location": "Al-Hakim Mosque Cairo",
-    "city": "Giza",
-    "country": "Egypt",
-    "url": "https://allevents.in/cairo/cairo-explore-al-hakim-mosque-with-local-guide/2600031129362308",
-    "ticket_type": "Registration / Tickets",
-    "organizer": "AllEvents Organizer",
-    "description": "",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "1st Aerobics Africa Cup Egypt 2026 LIVE",
-      "NVICinema x Animatex 90 Years of Egyptian Animation"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://allevents.in/cairo/cairo-explore-al-hakim-mosque-with-local-guide/2600031129362308",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "mu_1797702906",
-    "title": "German Practice | Meet Friends (Professional Host)",
-    "source": "Meetup",
-    "start_date": "2026-11-29T15:00:00",
-    "end_date": null,
-    "date_display": "Nov 29, 2026 · 03:00 PM",
-    "location": "TBA",
-    "city": "Alexandria",
-    "country": "Egypt",
-    "url": "https://www.meetup.com/wien-english/events/317543102/",
-    "ticket_type": "Free",
-    "organizer": "✅ Vienna Conversation Exchange | Daily Events!",
-    "description": "Do you ever feel a bit nervous when speaking German? You’re not alone. Many of us want to express ourselves more confidently, but it’s hard to find a safe, supportive space to practice.\nThat’s why we created this warm, judgment-free group where you can have real, meaningful conversations, connect wi",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 5,
-    "clash_details": [
-      "The 12th HIPH International Conference AlexHealth 2026",
-      "Mina Nader | Alexandria - 29 Nov",
-      "🗣️ English Speaking Practice - Professional Host!"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.meetup.com/wien-english/events/317543102/",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -430,49 +214,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "tm_Mina-Nader_9542",
-    "title": "Mina Nader | Alexandria - 29 Nov",
-    "source": "TicketsMarche",
-    "start_date": "2026-11-29T18:00:00",
-    "end_date": null,
-    "date_display": "Alexandria - 29 Nov · 08:30 PM",
-    "location": "Mina Nader",
-    "city": "Alexandria",
-    "country": "Egypt",
-    "url": "https://www.ticketsmarche.com/event/Mina-Nader_9542",
-    "ticket_type": "750.00 EGP",
-    "organizer": "Fada x Mina nader..",
-    "description": "Mina Nader | Alexandria - 29 Nov organized by Fada x Mina nader... Tickets available on TicketsMarche (750.00 EGP). Venue: Mina Nader.",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 5,
-    "clash_details": [
-      "The 12th HIPH International Conference AlexHealth 2026",
-      "German Practice | Meet Friends (Professional Host)",
-      "🗣️ English Speaking Practice - Professional Host!"
-    ],
-    "raw_caption": null,
-    "organizer_email": "support@ticketsmarche.com",
-    "organizer_instagram": "ticketsmarche",
-    "organizer_linkedin": "company/ticketsmarche",
-    "organizer_phone": "16826",
-    "proof_url": "https://www.ticketsmarche.com/event/Mina-Nader_9542",
-    "proof_type": "Ticketsmarche Verified Registry",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
     "event_id": "ae_200031089850331",
     "title": "NVICinema x Animatex 90 Years of Egyptian Animation",
     "source": "AllEvents",
@@ -495,10 +236,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 2,
     "clash_details": [
-      "1st Aerobics Africa Cup Egypt 2026 LIVE",
-      "Cairo Explore Al-Hakim Mosque with Local Guide"
+      "1st Aerobics Africa Cup Egypt 2026 LIVE"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -515,44 +255,40 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1969141565",
-    "title": "🗣️ English Speaking Practice - Professional Host!",
-    "source": "Meetup",
+    "event_id": "tm_9569",
+    "title": "Mina Nader | Egypt Tour",
+    "source": "TicketsMarche",
     "start_date": "2026-11-29T20:00:00",
     "end_date": null,
-    "date_display": "Nov 29, 2026 · 08:00 PM",
-    "location": "TBA",
-    "city": "Alexandria",
+    "date_display": "Nov 29 ,30  & 1 Dec",
+    "location": "Mina Nader",
+    "city": "Cairo",
     "country": "Egypt",
-    "url": "https://www.meetup.com/wien-english/events/317557685/",
-    "ticket_type": "Free",
-    "organizer": "✅ Vienna Conversation Exchange | Daily Events!",
-    "description": "**Practice English online in a fun, supportive space, for free!**\nGet real-time speaking experience, meet new people, and improve fast with guided feedback.\n🔑 **What to Expect:**\n✅ **Live 1-on-1 Conversations**\n\n* Chat with different partners at your level\n* Each round = 3-5 min vocab warmup + 12 mi",
-    "category": "Volunteering, SDGs & Cultural Exchange",
+    "url": "https://www.ticketsmarche.com/event/9569",
+    "ticket_type": "Free / Paid Tickets",
+    "organizer": "Fada x Mina nader..",
+    "description": "Mina Nader | Egypt Tour organized by Fada x Mina nader... Tickets available on TicketsMarche (Free / Paid Tickets). Venue: Mina Nader.",
+    "category": "General Event",
     "aiesec_tags": [
-      "culture",
-      "volunteering",
-      "sdg",
-      "exchange"
+      "general"
     ],
-    "b2c_score": 7.0,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Promote Global Volunteer Projects & SDG Alignment",
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 3,
     "clash_details": [
-      "The 12th HIPH International Conference AlexHealth 2026",
-      "German Practice | Meet Friends (Professional Host)",
-      "Mina Nader | Alexandria - 29 Nov"
+      "CLOUD UNLOCKED: Discover What's  Possible!",
+      "Stormalong X Boom Room"
     ],
     "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.meetup.com/wien-english/events/317557685/",
-    "proof_type": "Official Organizer Announcement",
+    "organizer_email": "support@ticketsmarche.com",
+    "organizer_instagram": "ticketsmarche",
+    "organizer_linkedin": "company/ticketsmarche",
+    "organizer_phone": "16826",
+    "proof_url": "https://www.ticketsmarche.com/event/9569",
+    "proof_type": "Ticketsmarche Verified Registry",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
     "registration_url": null,
@@ -594,48 +330,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": "company/ticketsmarche",
     "organizer_phone": "16826",
     "proof_url": "https://www.ticketsmarche.com/event/Stormalong_9765",
-    "proof_type": "Ticketsmarche Verified Registry",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "tm_9569",
-    "title": "Mina Nader | Egypt Tour",
-    "source": "TicketsMarche",
-    "start_date": "2026-11-29T20:00:00",
-    "end_date": null,
-    "date_display": "Nov 29 ,30  & 1 Dec",
-    "location": "Mina Nader",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.ticketsmarche.com/event/9569",
-    "ticket_type": "Free / Paid Tickets",
-    "organizer": "Fada x Mina nader..",
-    "description": "Mina Nader | Egypt Tour organized by Fada x Mina nader... Tickets available on TicketsMarche (Free / Paid Tickets). Venue: Mina Nader.",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "Stormalong X Boom Room",
-      "CLOUD UNLOCKED: Discover What's  Possible!"
-    ],
-    "raw_caption": null,
-    "organizer_email": "support@ticketsmarche.com",
-    "organizer_instagram": "ticketsmarche",
-    "organizer_linkedin": "company/ticketsmarche",
-    "organizer_phone": "16826",
-    "proof_url": "https://www.ticketsmarche.com/event/9569",
     "proof_type": "Ticketsmarche Verified Registry",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -708,11 +402,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party",
-      "e-AGE26"
+      "🌐 English Conversation Practice: Professional Host!",
+      "surprise party"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -751,7 +445,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -796,11 +490,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
-      "surprise party",
-      "e-AGE26"
+      "🌐 English Conversation Practice: Professional Host!",
+      "surprise party"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -808,6 +502,139 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/alexandria/instrumental-concert-piano-guitar-violin-2026/200031090039902",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_2600031129359850",
+    "title": "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+    "source": "AllEvents",
+    "start_date": "2026-11-30T08:30:00",
+    "end_date": null,
+    "date_display": "Mon, 30 Nov • 08:30 AM + 91 more",
+    "location": "Hurghada Meet Point",
+    "city": "Hurghada",
+    "country": "Egypt",
+    "url": "https://allevents.in/hurghada/hurghada-royal-seascope-submarine-cruise-with-snorkel-stop/2600031129359850",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 7,
+    "clash_details": [
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup",
+      "DYKRESAN TILL EGYPTEN HT26"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/hurghada/hurghada-royal-seascope-submarine-cruise-with-snorkel-stop/2600031129359850",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_2600031129361502",
+    "title": "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+    "source": "AllEvents",
+    "start_date": "2026-11-30T08:30:00",
+    "end_date": null,
+    "date_display": "Mon, 30 Nov • 08:30 AM + 91 more",
+    "location": "Hurghada Marina",
+    "city": "Hurghada",
+    "country": "Egypt",
+    "url": "https://allevents.in/hurghada/from-el-gouna-royal-seascope-submarine-with-snorkel-stop/2600031129361502",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 7,
+    "clash_details": [
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup",
+      "DYKRESAN TILL EGYPTEN HT26"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/hurghada/from-el-gouna-royal-seascope-submarine-with-snorkel-stop/2600031129361502",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "mu_911995725",
+    "title": "🌐 English Conversation Practice: Professional Host!",
+    "source": "Meetup",
+    "start_date": "2026-11-30T10:00:00",
+    "end_date": null,
+    "date_display": "Nov 30, 2026 · 10:00 AM",
+    "location": "TBA",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "url": "https://www.meetup.com/athens-english/events/317564577/",
+    "ticket_type": "Free",
+    "organizer": "🤝 Athens Conversation Exchange",
+    "description": "**Practice English online in a fun, supportive space, for free!**\nGet real-time speaking experience, meet new people, and improve fast with guided feedback.\n🔑 **What to Expect:**\n✅ **Live 1-on-1 Conversations**\n\n* Chat with different partners at your level\n* Each round = 3-5 min vocab warmup + 12 mi",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general",
+      "culture",
+      "volunteering",
+      "sdg",
+      "exchange"
+    ],
+    "b2c_score": 7.0,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 32,
+    "clash_details": [
+      "CIPEG 2026 Annual Meeting",
+      "Instrumental Concert (Piano Guitar Violin) 2026",
+      "surprise party"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.meetup.com/athens-english/events/317564577/",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -841,11 +668,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "e-AGE26"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -853,6 +680,92 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/alexandria/surprise-party/200031136838859",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_2600031129346519",
+    "title": "Hurghada Dolphin World Show with Walruses and Pickup",
+    "source": "AllEvents",
+    "start_date": "2026-11-30T10:30:00",
+    "end_date": null,
+    "date_display": "Mon, 30 Nov • 10:30 AM + 56 more",
+    "location": "Dolphin World Show",
+    "city": "Hurghada",
+    "country": "Egypt",
+    "url": "https://allevents.in/hurghada/hurghada-dolphin-world-show-with-walruses-and-pickup/2600031129346519",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 7,
+    "clash_details": [
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "DYKRESAN TILL EGYPTEN HT26"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/hurghada/hurghada-dolphin-world-show-with-walruses-and-pickup/2600031129346519",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_2600031129362308",
+    "title": "Cairo Explore Al-Hakim Mosque with Local Guide",
+    "source": "AllEvents",
+    "start_date": "2026-11-30T12:00:00",
+    "end_date": null,
+    "date_display": "Mon, 30 Nov • 12:00 PM + 94 more",
+    "location": "Al-Hakim Mosque Cairo",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/cairo-explore-al-hakim-mosque-with-local-guide/2600031129362308",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 46,
+    "clash_details": [
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)",
+      "The Red Sea Adventure"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/cairo-explore-al-hakim-mosque-with-local-guide/2600031129362308",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -884,7 +797,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -905,7 +818,96 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_98078554",
+    "event_id": "mu_31431680",
+    "title": "🌍German Practice | Meet Friends (Professional Host)",
+    "source": "Meetup",
+    "start_date": "2026-11-30T15:00:00",
+    "end_date": null,
+    "date_display": "Nov 30, 2026 · 03:00 PM",
+    "location": "TBA",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "url": "https://www.meetup.com/wien-english/events/317567225/",
+    "ticket_type": "Free",
+    "organizer": "✅ Vienna Conversation Exchange | Daily Events!",
+    "description": "Do you ever feel a bit nervous when speaking German? You’re not alone. Many of us want to express ourselves more confidently, but it’s hard to find a safe, supportive space to practice.\nThat’s why we created this warm, judgment-free group where you can have real, meaningful conversations, connect wi",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 32,
+    "clash_details": [
+      "CIPEG 2026 Annual Meeting",
+      "Instrumental Concert (Piano Guitar Violin) 2026",
+      "🌐 English Conversation Practice: Professional Host!"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.meetup.com/wien-english/events/317567225/",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_200031167288405",
+    "title": "AI for Analytics and Decision-Making Course",
+    "source": "AllEvents",
+    "start_date": "2026-11-30T17:00:00",
+    "end_date": null,
+    "date_display": "Mon, 30 Nov, 2026 - 05:00 PM",
+    "location": "BUE ( The British University in Egypt)",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/ai-for-analytics-and-decision-making-course/200031167288405",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "Youth Leadership & Skills Workshops",
+    "aiesec_tags": [
+      "workshop",
+      "skills",
+      "leadership",
+      "development"
+    ],
+    "b2c_score": 7.5,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 46,
+    "clash_details": [
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "Mawawil (Seated)",
+      "The Red Sea Adventure"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/ai-for-analytics-and-decision-making-course/200031167288405",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "mu_1985446494",
     "title": "The Psychology circle & community | connect beyond small talk",
     "source": "Meetup",
     "start_date": "2026-11-30T17:00:00",
@@ -927,7 +929,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "El Khatba X Boom Room",
       "Inspire Toastmasters Club Meeting",
@@ -948,7 +950,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1943769225",
+    "event_id": "mu_283726029",
     "title": "🍃 Madinaty x Nu-Cairo | Your Social Crew (27–45)",
     "source": "Meetup",
     "start_date": "2026-11-30T17:00:00",
@@ -991,6 +993,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "tm_Mina-Nader_9543",
+    "title": "Mina Nader | Alexandria - 30 Nov",
+    "source": "TicketsMarche",
+    "start_date": "2026-11-30T18:00:00",
+    "end_date": null,
+    "date_display": "Alexandria - 30 Nov · 08:30 PM",
+    "location": "Mina Nader",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "url": "https://www.ticketsmarche.com/event/Mina-Nader_9543",
+    "ticket_type": "750.00 EGP",
+    "organizer": "Fada x Mina nader..",
+    "description": "Mina Nader | Alexandria - 30 Nov organized by Fada x Mina nader... Tickets available on TicketsMarche (750.00 EGP). Venue: Mina Nader.",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 32,
+    "clash_details": [
+      "CIPEG 2026 Annual Meeting",
+      "Instrumental Concert (Piano Guitar Violin) 2026",
+      "🌐 English Conversation Practice: Professional Host!"
+    ],
+    "raw_caption": null,
+    "organizer_email": "support@ticketsmarche.com",
+    "organizer_instagram": "ticketsmarche",
+    "organizer_linkedin": "company/ticketsmarche",
+    "organizer_phone": "16826",
+    "proof_url": "https://www.ticketsmarche.com/event/Mina-Nader_9543",
+    "proof_type": "Ticketsmarche Verified Registry",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "tm_El-Khatba_9718",
     "title": "El Khatba X Boom Room",
     "source": "TicketsMarche",
@@ -1013,7 +1058,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "Inspire Toastmasters Club Meeting",
@@ -1056,11 +1101,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp",
-      "Opening"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "The Red Sea Adventure"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1099,11 +1144,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "NexDev_DevOps_Bootcamp",
-      "Opening"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1187,11 +1232,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1230,11 +1275,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "Opening"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1273,11 +1318,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1316,11 +1361,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1408,11 +1453,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Tech Talent Sourcing for Global Talent",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1420,6 +1465,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": "company/n",
     "organizer_phone": null,
     "proof_url": "https://www.meetup.com/hack-the-box-meetup-poland/events/317486606/",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_200031167287056",
+    "title": "Policy Club",
+    "source": "AllEvents",
+    "start_date": "2026-12-01T18:00:00",
+    "end_date": null,
+    "date_display": "Tue, 01 Dec, 2026 - 06:00 PM",
+    "location": "Founders Spaces",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/policy-club-نادي-السينما/200031167287056",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 46,
+    "clash_details": [
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/policy-club-نادي-السينما/200031167287056",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -1451,11 +1539,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1494,11 +1582,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1537,11 +1625,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1580,11 +1668,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1623,11 +1711,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1666,11 +1754,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 7,
     "clash_details": [
-      "El Gouna Photo Week 2026",
-      "Salty Sphynxter 14 (Dec 26)",
-      "05 Dec - 09 Dec 2026 4 nights Mini Safari (Abu Nuhas - Ras Muhammad - Thistlegorm)"
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1712,11 +1800,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1757,11 +1845,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1803,11 +1891,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Target Medical, Dental & Pharmacy Undergraduates for Global Volunteer Projects",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": "info@alexu.edu.eg",
@@ -1824,7 +1912,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3522838796",
+    "event_id": "mu_2996392497",
     "title": "Inspire Toastmasters Club Meeting",
     "source": "Meetup",
     "start_date": "2026-12-02T17:00:00",
@@ -1850,7 +1938,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Partner Outreach with Toastmasters: Joint Activation / PR Collaboration",
     "parallel_org": "Toastmasters",
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -1871,7 +1959,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_2184951129",
+    "event_id": "mu_4016236830",
     "title": "✨Founders for Founders (F4F): Weekly Meetup for Entrepreneurs",
     "source": "Meetup",
     "start_date": "2026-12-02T17:00:00",
@@ -1893,11 +1981,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1914,7 +2002,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_996591159",
+    "event_id": "mu_3806960436",
     "title": "إعادة لقاء هجين: معركة ذي قار x علم النفس التحليلي (عن بعد)",
     "source": "Meetup",
     "start_date": "2026-12-02T18:00:00",
@@ -1936,11 +2024,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1979,11 +2067,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2022,11 +2110,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2067,11 +2155,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2112,11 +2200,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2124,6 +2212,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/cairo/hope-pediatric-masterclass-the-clinic-edition-the-first-visit/200031066417234",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_200031158580648",
+    "title": "Includere  un verbo. Praticarlo ogni giorno  responsabilit di tutti.",
+    "source": "AllEvents",
+    "start_date": "2026-12-03T08:45:00",
+    "end_date": null,
+    "date_display": "Thu, 03 Dec • 08:45 AM",
+    "location": "Legambiente Spoleto",
+    "city": "Assiut",
+    "country": "Egypt",
+    "url": "https://allevents.in/spoleto/includere-è-un-verbo-praticarlo-ogni-giorno-è-responsabilità-di-tutti/200031158580648",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 5,
+    "clash_details": [
+      "Dario Ianes - Oltre gli stereotipi dentro le relazioni",
+      "VINTAGE Fest Grosseto - 2 Edizione",
+      "TERNI - Pala terni Paolo crepet Riprendersi lanima"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/spoleto/includere-è-un-verbo-praticarlo-ogni-giorno-è-responsabilità-di-tutti/200031158580648",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -2159,11 +2290,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2202,11 +2333,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2245,11 +2376,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2288,11 +2419,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2331,11 +2462,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Includere  un verbo. Praticarlo ogni giorno  responsabilit di tutti.",
       "VINTAGE Fest Grosseto - 2 Edizione",
-      "TERNI - Pala terni Paolo crepet Riprendersi lanima",
-      "Crea il tuo biglietto di Natale"
+      "TERNI - Pala terni Paolo crepet Riprendersi lanima"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2374,11 +2505,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2417,11 +2548,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2460,11 +2591,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2503,11 +2634,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2546,11 +2677,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 7,
     "clash_details": [
-      "DYKRESAN TILL EGYPTEN HT26",
-      "Salty Sphynxter 14 (Dec 26)",
-      "05 Dec - 09 Dec 2026 4 nights Mini Safari (Abu Nuhas - Ras Muhammad - Thistlegorm)"
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2589,7 +2720,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -2632,7 +2763,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -2675,7 +2806,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -2718,11 +2849,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2761,11 +2892,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2804,11 +2935,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2825,7 +2956,50 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1585062297",
+    "event_id": "ae_200031167286154",
+    "title": "Weihnachtsmarkt an der DSB Kairo",
+    "source": "AllEvents",
+    "start_date": "2026-12-04T02:30:00",
+    "end_date": null,
+    "date_display": "Fri, 04 Dec, 2026 - 02:30 AM",
+    "location": "8 Mohamed Mahmoud St., Bab El Louk, Cairo, Egypt, 11111",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/weihnachtsmarkt-an-der-dsb-kairo/200031167286154",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 46,
+    "clash_details": [
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/weihnachtsmarkt-an-der-dsb-kairo/200031167286154",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "mu_2497805402",
     "title": "⛺️ Fayoum camp - one day desert adventure",
     "source": "Meetup",
     "start_date": "2026-12-04T05:00:00",
@@ -2849,7 +3023,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -2892,11 +3066,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2938,11 +3112,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2981,11 +3155,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3024,11 +3198,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3067,11 +3241,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3110,11 +3284,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3153,7 +3327,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -3199,11 +3373,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3242,11 +3416,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3330,11 +3504,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3373,11 +3547,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3416,11 +3590,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3462,11 +3636,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3507,11 +3681,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Tech Talent Sourcing for Global Talent",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3550,11 +3724,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3593,11 +3767,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3638,7 +3812,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Promote Cross-Cultural Exchange",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -3685,7 +3859,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Deploy tech recruitment desk at GrEEK Campus to pitch student coders on international tech internships.",
     "parallel_org": "Google Developer Group (GDG)",
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -3728,11 +3902,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3771,11 +3945,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 7,
     "clash_details": [
-      "DYKRESAN TILL EGYPTEN HT26",
-      "El Gouna Photo Week 2026",
-      "05 Dec - 09 Dec 2026 4 nights Mini Safari (Abu Nuhas - Ras Muhammad - Thistlegorm)"
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3817,11 +3991,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3860,11 +4034,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3942,11 +4116,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Includere  un verbo. Praticarlo ogni giorno  responsabilit di tutti.",
       "Dario Ianes - Oltre gli stereotipi dentro le relazioni",
-      "TERNI - Pala terni Paolo crepet Riprendersi lanima",
-      "Crea il tuo biglietto di Natale"
+      "TERNI - Pala terni Paolo crepet Riprendersi lanima"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3963,7 +4137,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_440963763",
+    "event_id": "mu_1713008901",
     "title": "Startup Pitch event - Validate your idea - Ep2",
     "source": "Meetup",
     "start_date": "2026-12-05T11:00:00",
@@ -3988,11 +4162,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4034,11 +4208,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4077,11 +4251,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4098,7 +4272,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3018310994",
+    "event_id": "mu_4094718951",
     "title": "Wadi Degla Camp in Maadi with night hike🤩✨",
     "source": "Meetup",
     "start_date": "2026-12-05T13:00:00",
@@ -4120,7 +4294,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -4141,14 +4315,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_976802594",
+    "event_id": "mu_3089418053",
     "title": "Rise & Create: Women’s Art & Meditation Circle",
     "source": "Meetup",
     "start_date": "2026-12-05T14:00:00",
     "end_date": null,
     "date_display": "Dec 05, 2026 · 02:00 PM",
     "location": "TBA",
-    "city": "Cairo",
+    "city": "Alexandria",
     "country": "Egypt",
     "url": "https://www.meetup.com/rise-create-women-s-healing-circle/events/317466821/",
     "ticket_type": "Free",
@@ -4163,11 +4337,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 32,
     "clash_details": [
-      "The Psychology circle & community | connect beyond small talk",
-      "El Khatba X Boom Room",
-      "Inspire Toastmasters Club Meeting"
+      "CIPEG 2026 Annual Meeting",
+      "Instrumental Concert (Piano Guitar Violin) 2026",
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4208,11 +4382,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4251,11 +4425,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4294,11 +4468,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Includere  un verbo. Praticarlo ogni giorno  responsabilit di tutti.",
       "Dario Ianes - Oltre gli stereotipi dentro le relazioni",
-      "VINTAGE Fest Grosseto - 2 Edizione",
-      "TERNI - Pala terni Paolo crepet Riprendersi lanima"
+      "VINTAGE Fest Grosseto - 2 Edizione"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4315,7 +4489,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_559740262",
+    "event_id": "mu_3209310953",
     "title": "2027 On Purpose - workshop",
     "source": "Meetup",
     "start_date": "2026-12-05T17:00:00",
@@ -4340,7 +4514,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -4361,7 +4535,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_2388602458",
+    "event_id": "mu_4189820864",
     "title": "Egypt Azure Community— TBD",
     "source": "Meetup",
     "start_date": "2026-12-05T17:00:00",
@@ -4385,7 +4559,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -4428,11 +4602,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 7,
     "clash_details": [
-      "DYKRESAN TILL EGYPTEN HT26",
-      "El Gouna Photo Week 2026",
-      "Salty Sphynxter 14 (Dec 26)"
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4471,7 +4645,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -4514,7 +4688,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -4557,11 +4731,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4600,11 +4774,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4643,11 +4817,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4656,6 +4830,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_phone": "16826",
     "proof_url": "https://www.ticketsmarche.com/event/saint_levant_9629",
     "proof_type": "Ticketsmarche Verified Registry",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_200031165810522",
+    "title": "Releasing album Marakeb",
+    "source": "AllEvents",
+    "start_date": "2026-12-05T20:00:00",
+    "end_date": null,
+    "date_display": "Sat, 05 Dec, 2026 - 08:00 PM",
+    "location": "298 Port Said Street, Cleopatra, Alexandria, Egypt, 33612",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "url": "https://allevents.in/alexandria/releasing-album-marakeb-مراكب/200031165810522",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 32,
+    "clash_details": [
+      "CIPEG 2026 Annual Meeting",
+      "Instrumental Concert (Piano Guitar Violin) 2026",
+      "🌐 English Conversation Practice: Professional Host!"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/alexandria/releasing-album-marakeb-مراكب/200031165810522",
+    "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
     "registration_url": null,
@@ -4686,11 +4903,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Includere  un verbo. Praticarlo ogni giorno  responsabilit di tutti.",
       "Dario Ianes - Oltre gli stereotipi dentro le relazioni",
-      "VINTAGE Fest Grosseto - 2 Edizione",
-      "Crea il tuo biglietto di Natale"
+      "VINTAGE Fest Grosseto - 2 Edizione"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4729,11 +4946,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4772,11 +4989,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4818,11 +5035,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4864,11 +5081,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4907,11 +5124,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4950,11 +5167,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4993,11 +5210,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 42,
+    "clash_count": 46,
     "clash_details": [
-      "Mawawil (Seated)",
-      "The Red Sea Adventure",
-      "NexDev_DevOps_Bootcamp"
+      "Cairo Explore Al-Hakim Mosque with Local Guide",
+      "AI for Analytics and Decision-Making Course",
+      "Mawawil (Seated)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5036,11 +5253,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 27,
+    "clash_count": 32,
     "clash_details": [
       "CIPEG 2026 Annual Meeting",
       "Instrumental Concert (Piano Guitar Violin) 2026",
-      "surprise party"
+      "🌐 English Conversation Practice: Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5079,7 +5296,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 18,
     "clash_details": [
       "The Psychology circle & community | connect beyond small talk",
       "El Khatba X Boom Room",
@@ -5122,11 +5339,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Comedy Gang",
       "The Advanced Inward Turn Retreat Deepening the inner work by Marion Gilbert.",
-      "ASWATHomage to El-Salam The Urban Frontier of Mahraganat Music"
+      "Egypt Gastrohep"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5211,7 +5428,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -5230,52 +5447,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
-  },
-  {
-    "event_id": "fb_make_friends_cairo_2026",
-    "title": "Cairo International Youth Language & Cultural Exchange Night",
-    "source": "Facebook Events",
-    "start_date": "2026-12-07T11:25:11.925184",
-    "end_date": null,
-    "date_display": "Dec 07, 2026 · 07:30 PM",
-    "location": "Zamalek Youth Cultural Lounge, 26th of July Corridor, Zamalek, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.facebook.com/groups/cairomakefriends",
-    "ticket_type": "Free Admission / Open to All Youth",
-    "organizer": "Make Friends Cairo Youth Community (@cairomakefriends)",
-    "description": "The most active youth and international student cultural exchange gathering in Greater Cairo. Convenes university students, foreign exchange delegates, language learners, and young professionals for cross-cultural dialogues and networking in Zamalek.",
-    "category": "Campus & Student Activities",
-    "aiesec_tags": [
-      "campus",
-      "students",
-      "youth",
-      "education"
-    ],
-    "b2c_score": 7.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 17,
-    "clash_details": [
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles",
-      "The Naguib Mahfouz Medal For Literature Award Ceremony"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.facebook.com/groups/cairomakefriends",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://www.facebook.com/groups/cairomakefriends",
-    "organizer_profile_url": "https://www.facebook.com/groups/cairomakefriends",
-    "post_direct_url": "https://www.facebook.com/groups/cairomakefriends",
-    "is_social_first": true
   },
   {
     "event_id": "ae_200030766336839",
@@ -5303,7 +5474,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -5349,8 +5520,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5365,6 +5536,52 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "fb_make_friends_cairo_2026",
+    "title": "Cairo International Youth Language & Cultural Exchange Night",
+    "source": "Facebook Events",
+    "start_date": "2026-12-07T22:00:47.046659",
+    "end_date": null,
+    "date_display": "Dec 07, 2026 · 07:30 PM",
+    "location": "Zamalek Youth Cultural Lounge, 26th of July Corridor, Zamalek, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.facebook.com/groups/cairomakefriends",
+    "ticket_type": "Free Admission / Open to All Youth",
+    "organizer": "Make Friends Cairo Youth Community (@cairomakefriends)",
+    "description": "The most active youth and international student cultural exchange gathering in Greater Cairo. Convenes university students, foreign exchange delegates, language learners, and young professionals for cross-cultural dialogues and networking in Zamalek.",
+    "category": "Campus & Student Activities",
+    "aiesec_tags": [
+      "campus",
+      "students",
+      "youth",
+      "education"
+    ],
+    "b2c_score": 7.8,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 17,
+    "clash_details": [
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner",
+      "Skrew X Boom Room"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.facebook.com/groups/cairomakefriends",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://www.facebook.com/groups/cairomakefriends",
+    "organizer_profile_url": "https://www.facebook.com/groups/cairomakefriends",
+    "post_direct_url": "https://www.facebook.com/groups/cairomakefriends",
+    "is_social_first": true
   },
   {
     "event_id": "eb_340551551",
@@ -5393,7 +5610,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
       "Le Grand Bal de Versailles",
-      "The Naguib Mahfouz Medal For Literature Award Ceremony"
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5480,7 +5697,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -5526,8 +5743,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "The Naguib Mahfouz Medal For Literature Award Ceremony"
+      "Camélia Dinner",
+      "Skrew X Boom Room"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5566,11 +5783,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "The Advanced Inward Turn Retreat Deepening the inner work by Marion Gilbert.",
-      "ASWATHomage to El-Salam The Urban Frontier of Mahraganat Music"
+      "Egypt Gastrohep"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5652,11 +5869,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
-      "ASWATHomage to El-Salam The Urban Frontier of Mahraganat Music"
+      "Egypt Gastrohep"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5783,7 +6000,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -5828,7 +6045,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -5871,7 +6088,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -5883,49 +6100,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/cairo/حفل-الموسيقار-الكبير-عمر-خيرت-على-المسرح-الكبير-بدار-الاوبرا-المصرية-بالقاهرة-9-ديسمبر-2026/200030913750138",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "eb_4015592917",
-    "title": "The Naguib Mahfouz Medal For Literature Award Ceremony",
-    "source": "Eventbrite",
-    "start_date": "2026-12-10T00:00:00",
-    "end_date": "2026-12-10T00:00:00",
-    "date_display": "Dec 10, 2026 · 12:00 AM",
-    "location": "AUC - Tahrir Cultural Center (Oriental Hall)",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.eventbrite.com/e/the-naguib-mahfouz-medal-for-literature-award-ceremony-tickets-2004861660195",
-    "ticket_type": "Paid / Registration",
-    "organizer": "Eventbrite Organizer",
-    "description": "This year, the American University in Cairo Press celebrates 30 years of the Naguib Mahfouz Medal for Literature.",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 17,
-    "clash_details": [
-      "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.eventbrite.com/e/the-naguib-mahfouz-medal-for-literature-award-ceremony-tickets-2004861660195",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -5978,6 +6152,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "eb_4015592917",
+    "title": "The Naguib Mahfouz Medal For Literature Award Ceremony",
+    "source": "Eventbrite",
+    "start_date": "2026-12-10T00:00:00",
+    "end_date": "2026-12-10T00:00:00",
+    "date_display": "Dec 10, 2026 · 12:00 AM",
+    "location": "AUC - Tahrir Cultural Center (Oriental Hall)",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.eventbrite.com/e/the-naguib-mahfouz-medal-for-literature-award-ceremony-tickets-2004861660195",
+    "ticket_type": "Paid / Registration",
+    "organizer": "Eventbrite Organizer",
+    "description": "This year, the American University in Cairo Press celebrates 30 years of the Naguib Mahfouz Medal for Literature.",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 17,
+    "clash_details": [
+      "Cairo International Youth Language & Cultural Exchange Night",
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.eventbrite.com/e/the-naguib-mahfouz-medal-for-literature-award-ceremony-tickets-2004861660195",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ae_200031122623547",
     "title": "Crossing Zero Retreat",
     "source": "AllEvents",
@@ -6000,7 +6217,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6046,7 +6263,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major National Activation: Deploy Chapter Delegation, Booth Presence & Global Volunteer Recruitment",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6089,7 +6306,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6241,7 +6458,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3171493426",
+    "event_id": "mu_1473544773",
     "title": "Collective Roots · Finding our inner light",
     "source": "Meetup",
     "start_date": "2026-12-10T17:30:00",
@@ -6354,7 +6571,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6375,7 +6592,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_938042829",
+    "event_id": "mu_520322126",
     "title": "🏜 Saint Catherine Adventure from Cairo in Sinai Egypt",
     "source": "Meetup",
     "start_date": "2026-12-10T20:00:00",
@@ -6439,8 +6656,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Skrew X Boom Room"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -6482,8 +6699,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -6525,8 +6742,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -6565,7 +6782,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6608,7 +6825,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6656,8 +6873,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -6739,7 +6956,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6784,7 +7001,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6834,8 +7051,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "egypt@enactus.org",
@@ -6874,7 +7091,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6917,7 +7134,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6964,7 +7181,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Booth Booking & Direct Lead Generation for Global Talent / Teacher",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -6983,53 +7200,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
-  },
-  {
-    "event_id": "fb_bue_youth_leadership_2026",
-    "title": "BUE Youth Executive Leadership & Entrepreneurship Forum",
-    "source": "Facebook Events",
-    "start_date": "2026-12-11T11:25:11.925154",
-    "end_date": null,
-    "date_display": "Dec 11, 2026 · 01:00 PM",
-    "location": "BUE The British University in Egypt, El Shorouk City, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.bue.edu.eg/",
-    "ticket_type": "Registration Required / Certificate of Completion",
-    "organizer": "The British University in Egypt (BUE) Student Union & Business Faculty",
-    "description": "Interactive youth executive leadership and entrepreneurship forum hosted at BUE campus in El Shorouk. Designed for business, law, engineering, and economics undergraduates seeking executive decision-making frameworks, startup incubation, and international career readiness.",
-    "category": "University Conferences & Academic Forums",
-    "aiesec_tags": [
-      "university",
-      "academic",
-      "conference",
-      "campus",
-      "youth"
-    ],
-    "b2c_score": 8.7,
-    "b2c_priority": "HIGH",
-    "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
-    "parallel_org": "Student Union",
-    "clash_warning": true,
-    "clash_count": 17,
-    "clash_details": [
-      "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.facebook.com/thebritishuniversityinegypt",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://www.bue.edu.eg/",
-    "organizer_profile_url": "https://www.facebook.com/thebritishuniversityinegypt",
-    "post_direct_url": "https://www.facebook.com/thebritishuniversityinegypt",
-    "is_social_first": true
   },
   {
     "event_id": "ae_200031114169857",
@@ -7097,7 +7267,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -7186,8 +7356,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -7226,7 +7396,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -7272,8 +7442,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -7333,6 +7503,53 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "fb_bue_youth_leadership_2026",
+    "title": "BUE Youth Executive Leadership & Entrepreneurship Forum",
+    "source": "Facebook Events",
+    "start_date": "2026-12-11T22:00:47.046628",
+    "end_date": null,
+    "date_display": "Dec 11, 2026 · 01:00 PM",
+    "location": "BUE The British University in Egypt, El Shorouk City, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.bue.edu.eg/",
+    "ticket_type": "Registration Required / Certificate of Completion",
+    "organizer": "The British University in Egypt (BUE) Student Union & Business Faculty",
+    "description": "Interactive youth executive leadership and entrepreneurship forum hosted at BUE campus in El Shorouk. Designed for business, law, engineering, and economics undergraduates seeking executive decision-making frameworks, startup incubation, and international career readiness.",
+    "category": "University Conferences & Academic Forums",
+    "aiesec_tags": [
+      "university",
+      "academic",
+      "conference",
+      "campus",
+      "youth"
+    ],
+    "b2c_score": 8.7,
+    "b2c_priority": "HIGH",
+    "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
+    "parallel_org": "Student Union",
+    "clash_warning": true,
+    "clash_count": 17,
+    "clash_details": [
+      "Cairo International Youth Language & Cultural Exchange Night",
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.facebook.com/thebritishuniversityinegypt",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://www.bue.edu.eg/",
+    "organizer_profile_url": "https://www.facebook.com/thebritishuniversityinegypt",
+    "post_direct_url": "https://www.facebook.com/thebritishuniversityinegypt",
+    "is_social_first": true
+  },
+  {
     "event_id": "eb_3263383196",
     "title": "SAMA Annual Summit 2026",
     "source": "Eventbrite, AllEvents",
@@ -7361,8 +7578,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7422,6 +7639,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_200031167492304",
+    "title": "Shelter craft",
+    "source": "AllEvents",
+    "start_date": "2026-12-12T08:00:00",
+    "end_date": null,
+    "date_display": "Sat, 12 Dec, 2026 - 08:00 AM",
+    "location": "Wadi Degla Protectorates",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/فنون-إنشاء-المأوىٰ-shelter-craft/200031167492304",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 28,
+    "clash_details": [
+      "Hipomak at interpack MEA 2026  Hall 1 G50",
+      "Comedy Gang",
+      "The Advanced Inward Turn Retreat Deepening the inner work by Marion Gilbert."
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/فنون-إنشاء-المأوىٰ-shelter-craft/200031167492304",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ae_100002000997617740",
     "title": "8 Annual Meeting Societ Tosco Umbra di Chirurgia",
     "source": "AllEvents",
@@ -7465,6 +7725,51 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_200030723108408",
+    "title": "BIODIESEL PRODUCTION TRAINING  EGYPT 2026",
+    "source": "AllEvents",
+    "start_date": "2026-12-12T09:00:00",
+    "end_date": null,
+    "date_display": "Sat, 12 Dec • 09:00 AM + 2 more",
+    "location": "Greek campus 171 tahrir st., Cairo, Egypt, 11855",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/biodiesel-production-training-egypt-2026/200030723108408",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "B2B & Industrial Trade Expo",
+    "aiesec_tags": [
+      "trade_expo",
+      "b2b",
+      "industry"
+    ],
+    "b2c_score": 3.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "Low Priority B2C / Evaluate solely for B2B Corporate Sponsorship",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 28,
+    "clash_details": [
+      "Hipomak at interpack MEA 2026  Hall 1 G50",
+      "Comedy Gang",
+      "The Advanced Inward Turn Retreat Deepening the inner work by Marion Gilbert."
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/biodiesel-production-training-egypt-2026/200030723108408",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "mu_350144178",
     "title": "GitHub Is More Than Just Code  | بالعربي",
     "source": "Meetup",
@@ -7492,8 +7797,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7573,7 +7878,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -7746,7 +8051,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -7792,8 +8097,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -7832,7 +8137,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -7878,8 +8183,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 17,
     "clash_details": [
       "Cairo International Youth Language & Cultural Exchange Night",
-      "Better World Fund Cairo",
-      "Le Grand Bal de Versailles"
+      "Le Grand Bal de Versailles",
+      "Camélia Dinner"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -7918,7 +8223,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 26,
+    "clash_count": 28,
     "clash_details": [
       "Hipomak at interpack MEA 2026  Hall 1 G50",
       "Comedy Gang",
@@ -7982,7 +8287,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_2420020982",
+    "event_id": "mu_377741529",
     "title": "Improve Your Public Speaking - in Maadi",
     "source": "Meetup",
     "start_date": "2026-12-14T17:00:00",
@@ -8010,9 +8315,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 16,
     "clash_details": [
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
-      "Cairo Art Book Fair Edition #5"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90",
+      "Omar El Gamal Vol.70 - Interactive Comedy Show"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8020,6 +8325,52 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://www.meetup.com/cairotmclub/events/316894126/",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_200031165810319",
+    "title": "Cross-Cultural Collaboration Hiba Elgizouli (SudanEgypt) & Andi Stecher (Austria)",
+    "source": "AllEvents",
+    "start_date": "2026-12-14T19:00:00",
+    "end_date": null,
+    "date_display": "Mon, 14 Dec, 2026 - 07:00 PM",
+    "location": "298 Port Said Street, Cleopatra, Alexandria, Alexandria Governorate, Egypt",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "url": "https://allevents.in/alexandria/cross-cultural-collaboration-hiba-elgizouli-sudan-egypt-and-andi-stecher-austria/200031165810319",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "Volunteering, SDGs & Cultural Exchange",
+    "aiesec_tags": [
+      "culture",
+      "volunteering",
+      "sdg",
+      "exchange"
+    ],
+    "b2c_score": 7.0,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Promote Global Volunteer Projects & SDG Alignment",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 5,
+    "clash_details": [
+      "TRANSFORM YOUR GRAPHIC DESIGN WORK TO STAND OUT WORKSHOP - LEVEL 1",
+      "Dr. Khaled Ghattass X Bibliotheca Alexandrina",
+      "Cineolios Cinenights  Alexandria"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/alexandria/cross-cultural-collaboration-hiba-elgizouli-sudan-egypt-and-andi-stecher-austria/200031165810319",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -8057,8 +8408,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
-      "Cairo Art Book Fair Edition #5"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8100,11 +8451,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Cross-Cultural Collaboration Hiba Elgizouli (SudanEgypt) & Andi Stecher (Austria)",
       "TRANSFORM YOUR GRAPHIC DESIGN WORK TO STAND OUT WORKSHOP - LEVEL 1",
-      "Dr. Khaled Ghattass X Bibliotheca Alexandrina",
-      "Cineolios Cinenights  Alexandria"
+      "Dr. Khaled Ghattass X Bibliotheca Alexandrina"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8121,7 +8472,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3990959505",
+    "event_id": "mu_3465065333",
     "title": "Cairo Toastmasters Meeting - Develop your public speaking in Tagamo3!",
     "source": "Meetup",
     "start_date": "2026-12-15T17:00:00",
@@ -8189,10 +8540,10 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Cross-Cultural Collaboration Hiba Elgizouli (SudanEgypt) & Andi Stecher (Austria)",
       "Dr. Khaled Ghattass X Bibliotheca Alexandrina",
-      "🤖 Learn Gold Trading with Claude AI | Beginner-Friendly Workshop",
       "Cineolios Cinenights  Alexandria"
     ],
     "raw_caption": null,
@@ -8210,47 +8561,43 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "fb_paradox_summit_assiut_2026",
-    "title": "مؤتمر Paradox للقيادات الشبابية وريادة الأعمال بصعيد مصر",
-    "source": "Facebook Events",
-    "start_date": "2026-12-16T11:25:07.040791",
+    "event_id": "ae_200031167492507",
+    "title": "16 Dec - 19 Dec 2026  Hammerhead II 3 nights North Wrecks Abu Nuhas - SS Thistlegorm",
+    "source": "AllEvents",
+    "start_date": "2026-12-16T17:00:00",
     "end_date": null,
-    "date_display": "Dec 16, 2026 · 11:00 AM",
-    "location": "قاعة المؤتمرات الكبرى، أسيوط، صعيد مصر",
-    "city": "Assiut",
+    "date_display": "Wed, 16 Dec, 2026 - 05:00 PM",
+    "location": "Marina st, Hurghada, Hurghada, Egypt, 84517",
+    "city": "Hurghada",
     "country": "Egypt",
-    "url": "https://www.aun.edu.eg/",
-    "ticket_type": "Free Youth Entry (Online Registration)",
-    "organizer": "Assiut Youth Initiative & Upper Egypt Student Union",
-    "description": "ملتقى القيادات الشبابية السنوي الرائد في صعيد مصر. يجمع أكثر من 1,500 طالب من جامعات أسيوط وسوهاج وقنا لمناقشة ريادة الأعمال المجتمعية، الذكاء الاصطناعي، وتطوير المهارات القيادية للشباب.",
-    "category": "Youth Leadership & Skills Workshops",
+    "url": "https://allevents.in/hurghada/16-dec-19-dec-2026-hammerhead-ii-3-nights-north-wrecks-abu-nuhas-ss-thistlegorm/200031167492507",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
     "aiesec_tags": [
-      "workshop",
-      "training",
-      "skills"
+      "general"
     ],
-    "b2c_score": 6.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
-    "parallel_org": "Student Union",
-    "clash_warning": true,
-    "clash_count": 2,
-    "clash_details": [
-      "La Citt dei Supereroi"
-    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
     "organizer_linkedin": null,
     "organizer_phone": null,
-    "proof_url": "https://www.aun.edu.eg/",
-    "proof_type": "Direct Social Announcement Post",
+    "proof_url": "https://allevents.in/hurghada/16-dec-19-dec-2026-hammerhead-ii-3-nights-north-wrecks-abu-nuhas-ss-thistlegorm/200031167492507",
+    "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://www.aun.edu.eg/",
-    "organizer_profile_url": "https://www.aun.edu.eg/",
-    "post_direct_url": "https://www.aun.edu.eg/",
-    "is_social_first": true
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
   },
   {
     "event_id": "ae_3700030937475010",
@@ -8296,18 +8643,18 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "ae_200030976288639",
+    "event_id": "tm_khaled_ghattas_9600",
     "title": "Dr. Khaled Ghattass X Bibliotheca Alexandrina",
-    "source": "AllEvents, TicketsMarche",
-    "start_date": "2026-12-16T19:00:00",
+    "source": "TicketsMarche, AllEvents",
+    "start_date": "2026-12-16T20:00:00",
     "end_date": null,
-    "date_display": "Wed, 16 Dec, 2026 - 07:00 PM",
-    "location": "مكتبة الاسكندرية - Bibliotheca Alexandrina",
+    "date_display": "Dec 16 · 07:00 PM",
+    "location": "Bibliotheca Alexandrina",
     "city": "Alexandria",
     "country": "Egypt",
-    "url": "https://allevents.in/alexandria/dr-khaled-ghattass-x-bibliotheca-alexandrina/200030976288639",
-    "ticket_type": "Registration / Tickets",
-    "organizer": "AllEvents Organizer",
+    "url": "https://www.ticketsmarche.com/event/khaled_ghattas_9600",
+    "ticket_type": "550.00 EGP",
+    "organizer": "Fada Arts",
     "description": "Dr. Khaled Ghattass X Bibliotheca Alexandrina organized by Fada Arts. Tickets available on TicketsMarche (550.00 EGP). Venue: Bibliotheca Alexandrina.",
     "category": "General Event",
     "aiesec_tags": [
@@ -8318,10 +8665,10 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Cross-Cultural Collaboration Hiba Elgizouli (SudanEgypt) & Andi Stecher (Austria)",
       "TRANSFORM YOUR GRAPHIC DESIGN WORK TO STAND OUT WORKSHOP - LEVEL 1",
-      "🤖 Learn Gold Trading with Claude AI | Beginner-Friendly Workshop",
       "Cineolios Cinenights  Alexandria"
     ],
     "raw_caption": null,
@@ -8329,7 +8676,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_instagram": "ticketsmarche",
     "organizer_linkedin": "company/ticketsmarche",
     "organizer_phone": "16826",
-    "proof_url": "https://allevents.in/alexandria/dr-khaled-ghattass-x-bibliotheca-alexandrina/200030976288639",
+    "proof_url": "https://www.ticketsmarche.com/event/khaled_ghattas_9600",
     "proof_type": "Ticketsmarche Verified Registry",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -8337,6 +8684,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "fb_paradox_summit_assiut_2026",
+    "title": "مؤتمر Paradox للقيادات الشبابية وريادة الأعمال بصعيد مصر",
+    "source": "Facebook Events",
+    "start_date": "2026-12-16T22:00:42.642726",
+    "end_date": null,
+    "date_display": "Dec 16, 2026 · 11:00 AM",
+    "location": "قاعة المؤتمرات الكبرى، أسيوط، صعيد مصر",
+    "city": "Assiut",
+    "country": "Egypt",
+    "url": "https://www.aun.edu.eg/",
+    "ticket_type": "Free Youth Entry (Online Registration)",
+    "organizer": "Assiut Youth Initiative & Upper Egypt Student Union",
+    "description": "ملتقى القيادات الشبابية السنوي الرائد في صعيد مصر. يجمع أكثر من 1,500 طالب من جامعات أسيوط وسوهاج وقنا لمناقشة ريادة الأعمال المجتمعية، الذكاء الاصطناعي، وتطوير المهارات القيادية للشباب.",
+    "category": "Youth Leadership & Skills Workshops",
+    "aiesec_tags": [
+      "workshop",
+      "training",
+      "skills"
+    ],
+    "b2c_score": 6.8,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
+    "parallel_org": "Student Union",
+    "clash_warning": true,
+    "clash_count": 2,
+    "clash_details": [
+      "La Citt dei Supereroi"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.aun.edu.eg/",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://www.aun.edu.eg/",
+    "organizer_profile_url": "https://www.aun.edu.eg/",
+    "post_direct_url": "https://www.aun.edu.eg/",
+    "is_social_first": true
   },
   {
     "event_id": "ae_200031106221454",
@@ -8468,53 +8858,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "fb_modern_academy_fair_2026",
-    "title": "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
-    "source": "Facebook Events",
-    "start_date": "2026-12-17T11:25:11.925069",
-    "end_date": null,
-    "date_display": "Dec 17, 2026 · 09:00 AM",
-    "location": "Modern Academy Campus, Maadi, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.modern-academy.edu.eg/",
-    "ticket_type": "Free Student Admission (University ID / CV Required)",
-    "organizer": "Modern Academy for Engineering and Technology Student Union",
-    "description": "ملتقى التوظيف السنوي لطلاب وخريجي الأكاديمية الحديثة للهندسة والتكنولوجيا بالمعادي. يوفر أكثر من 800 فرصة تدريب وتوظيف بمشاركة 45 شركة رائدة في مجالات هندسة الحاسبات، الاتصالات، العمارة، وإدارة الأعمال. يشمل ورش عمل تفاعلية ومراجعة السيرة الذاتية مجاناً لجميع الطلاب والخريجين الجدد.",
-    "category": "Career & Recruitment Fairs",
-    "aiesec_tags": [
-      "career",
-      "job fair",
-      "student",
-      "cv",
-      "internship"
-    ],
-    "b2c_score": 9.2,
-    "b2c_priority": "HIGH",
-    "recommended_action": "Booth Booking & Direct Lead Generation for Global Talent / Teacher",
-    "parallel_org": "Student Union",
-    "clash_warning": true,
-    "clash_count": 16,
-    "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "Cairo Art Book Fair Edition #5"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.facebook.com/ModernAcademyMaadi",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://www.modern-academy.edu.eg/",
-    "organizer_profile_url": "https://www.facebook.com/ModernAcademyMaadi",
-    "post_direct_url": "https://www.facebook.com/ModernAcademyMaadi",
-    "is_social_first": true
-  },
-  {
     "event_id": "tm_cairo_book_fair_9751",
     "title": "Cairo Art Book Fair Edition #5",
     "source": "TicketsMarche",
@@ -8540,8 +8883,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "El Leila El Kebira X Teatro 90",
+      "Omar El Gamal Vol.70 - Interactive Comedy Show"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -8583,8 +8926,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "Omar El Gamal Vol.70 - Interactive Comedy Show"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -8628,8 +8971,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -8644,6 +8987,53 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "fb_modern_academy_fair_2026",
+    "title": "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
+    "source": "Facebook Events",
+    "start_date": "2026-12-17T22:00:47.046573",
+    "end_date": null,
+    "date_display": "Dec 17, 2026 · 09:00 AM",
+    "location": "Modern Academy Campus, Maadi, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.modern-academy.edu.eg/",
+    "ticket_type": "Free Student Admission (University ID / CV Required)",
+    "organizer": "Modern Academy for Engineering and Technology Student Union",
+    "description": "ملتقى التوظيف السنوي لطلاب وخريجي الأكاديمية الحديثة للهندسة والتكنولوجيا بالمعادي. يوفر أكثر من 800 فرصة تدريب وتوظيف بمشاركة 45 شركة رائدة في مجالات هندسة الحاسبات، الاتصالات، العمارة، وإدارة الأعمال. يشمل ورش عمل تفاعلية ومراجعة السيرة الذاتية مجاناً لجميع الطلاب والخريجين الجدد.",
+    "category": "Career & Recruitment Fairs",
+    "aiesec_tags": [
+      "career",
+      "job fair",
+      "student",
+      "cv",
+      "internship"
+    ],
+    "b2c_score": 9.2,
+    "b2c_priority": "HIGH",
+    "recommended_action": "Booth Booking & Direct Lead Generation for Global Talent / Teacher",
+    "parallel_org": "Student Union",
+    "clash_warning": true,
+    "clash_count": 16,
+    "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.facebook.com/ModernAcademyMaadi",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://www.modern-academy.edu.eg/",
+    "organizer_profile_url": "https://www.facebook.com/ModernAcademyMaadi",
+    "post_direct_url": "https://www.facebook.com/ModernAcademyMaadi",
+    "is_social_first": true
   },
   {
     "event_id": "ae_200031003689157",
@@ -8671,8 +9061,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8773,53 +9163,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "ig_the_greek_campus_open_hub",
-    "title": "The GrEEK Campus Open Startup Hub & Youth Co-Working Day",
-    "source": "Instagram Feeds",
-    "start_date": "2026-12-18T11:25:11.925210",
-    "end_date": null,
-    "date_display": "Dec 18, 2026 · 12:00 PM",
-    "location": "The Greek Campus, 28 Falaki St, Bab El Louk, Downtown Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.thegreekcampus.com/eventspaces",
-    "ticket_type": "Free Student Admission / RSVP Required",
-    "organizer": "The GrEEK Campus (@thegreekcampus)",
-    "description": "Downtown Cairo's iconic tech hub opening its doors for a full day of student workshops, startup showcases, and freelance career clinics. Features resident tech companies offering summer internships and project collaborations. Target Audience: Tech enthusiasts, designers, developers, and young entrepreneurs across Greater Cairo. Venue Details: The Greek Campus, Factory Building & Courtyard, 28 Falaki Street, Downtown Cairo. B2C Tactical Opportunity: Prime outdoor branding location for Global Volunteer and Global Talent.",
-    "category": "Campus & Student Activities",
-    "aiesec_tags": [
-      "campus",
-      "students",
-      "youth",
-      "education"
-    ],
-    "b2c_score": 7.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 16,
-    "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.thegreekcampus.com/eventspaces",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Instagram Feeds",
-    "registration_url": "https://www.thegreekcampus.com/eventspaces",
-    "organizer_profile_url": "https://www.thegreekcampus.com",
-    "post_direct_url": "https://www.thegreekcampus.com/eventspaces",
-    "is_social_first": true
-  },
-  {
-    "event_id": "mu_732043714",
+    "event_id": "mu_652249527",
     "title": "Egypt Azure Community— TBD",
     "source": "Meetup",
     "start_date": "2026-12-18T17:00:00",
@@ -8846,8 +9190,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8932,8 +9276,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -8975,8 +9319,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9018,8 +9362,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9063,8 +9407,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9081,7 +9425,53 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_340943796",
+    "event_id": "ig_the_greek_campus_open_hub",
+    "title": "The GrEEK Campus Open Startup Hub & Youth Co-Working Day",
+    "source": "Instagram Feeds",
+    "start_date": "2026-12-18T22:00:47.046709",
+    "end_date": null,
+    "date_display": "Dec 18, 2026 · 12:00 PM",
+    "location": "The Greek Campus, 28 Falaki St, Bab El Louk, Downtown Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.thegreekcampus.com/eventspaces",
+    "ticket_type": "Free Student Admission / RSVP Required",
+    "organizer": "The GrEEK Campus (@thegreekcampus)",
+    "description": "Downtown Cairo's iconic tech hub opening its doors for a full day of student workshops, startup showcases, and freelance career clinics. Features resident tech companies offering summer internships and project collaborations. Target Audience: Tech enthusiasts, designers, developers, and young entrepreneurs across Greater Cairo. Venue Details: The Greek Campus, Factory Building & Courtyard, 28 Falaki Street, Downtown Cairo. B2C Tactical Opportunity: Prime outdoor branding location for Global Volunteer and Global Talent.",
+    "category": "Campus & Student Activities",
+    "aiesec_tags": [
+      "campus",
+      "students",
+      "youth",
+      "education"
+    ],
+    "b2c_score": 7.8,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 16,
+    "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.thegreekcampus.com/eventspaces",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Instagram Feeds",
+    "registration_url": "https://www.thegreekcampus.com/eventspaces",
+    "organizer_profile_url": "https://www.thegreekcampus.com",
+    "post_direct_url": "https://www.thegreekcampus.com/eventspaces",
+    "is_social_first": true
+  },
+  {
+    "event_id": "mu_2765165187",
     "title": "DevFest Cairo 2026",
     "source": "Meetup, AllEvents",
     "start_date": "2026-12-19T07:00:00",
@@ -9106,8 +9496,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -9281,8 +9671,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9324,8 +9714,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_count": 16,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "M-HEAT Training | Cairo, Egypt | 15–18 December 2026",
-      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا"
+      "Cairo Art Book Fair Edition #5",
+      "El Leila El Kebira X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9364,11 +9754,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 5,
     "clash_details": [
+      "Cross-Cultural Collaboration Hiba Elgizouli (SudanEgypt) & Andi Stecher (Austria)",
       "TRANSFORM YOUR GRAPHIC DESIGN WORK TO STAND OUT WORKSHOP - LEVEL 1",
-      "Dr. Khaled Ghattass X Bibliotheca Alexandrina",
-      "🤖 Learn Gold Trading with Claude AI | Beginner-Friendly Workshop"
+      "Dr. Khaled Ghattass X Bibliotheca Alexandrina"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -9446,11 +9836,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
       "Teseenaty X Boom Room",
-      "Entreprenelle Female Leaders & Youth Skills Masterclass"
+      "Hamilton X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9489,11 +9879,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Teseenaty X Boom Room",
-      "Entreprenelle Female Leaders & Youth Skills Masterclass"
+      "Hamilton X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9534,7 +9924,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 4,
     "clash_details": [
       "Christmas Party",
       "THE PROMISE     Eripsaleen Choir Christmas Concert 2026",
@@ -9577,11 +9967,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Entreprenelle Female Leaders & Youth Skills Masterclass"
+      "Hamilton X Teatro 90"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -9596,52 +9986,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
-  },
-  {
-    "event_id": "ig_entreprenelle_skills_masterclass",
-    "title": "Entreprenelle Female Leaders & Youth Skills Masterclass",
-    "source": "Instagram Feeds",
-    "start_date": "2026-12-24T11:25:11.925248",
-    "end_date": null,
-    "date_display": "Dec 24, 2026 · 01:00 PM",
-    "location": "The Greek Campus, Downtown Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://entreprenelle.com/programs",
-    "ticket_type": "Free Youth Admission / Pre-Registration",
-    "organizer": "Entreprenelle Egypt (@entreprenelle)",
-    "description": "Empowerment and leadership masterclass curated by Entreprenelle targeting aspiring female entrepreneurs and university changemakers. Covers public speaking, pitch deck design, and international career navigation. Target Audience: University students, female founders, and young professionals. Venue Details: The Greek Campus, Downtown Cairo.",
-    "category": "Youth Leadership & Skills Workshops",
-    "aiesec_tags": [
-      "workshop",
-      "skills",
-      "leadership",
-      "development"
-    ],
-    "b2c_score": 7.5,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 10,
-    "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Teseenaty X Boom Room"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://entreprenelle.com/programs",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Instagram Feeds",
-    "registration_url": "https://entreprenelle.com/programs",
-    "organizer_profile_url": "https://entreprenelle.com",
-    "post_direct_url": "https://entreprenelle.com/programs",
-    "is_social_first": true
   },
   {
     "event_id": "tm_9853",
@@ -9666,7 +10010,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
@@ -9709,7 +10053,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
@@ -9774,14 +10118,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1538390636",
+    "event_id": "mu_272137216",
     "title": "Nuweiba 3 Days Adventure",
     "source": "Meetup",
     "start_date": "2026-12-24T20:30:00",
     "end_date": null,
     "date_display": "Dec 24, 2026 · 08:30 PM",
     "location": "Tahrir Square",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://www.meetup.com/greencampegypt/events/315322040/",
     "ticket_type": "Free",
@@ -9796,11 +10140,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 11,
     "clash_details": [
-      "6th Onco Egypt conference",
-      "Christmas Party",
-      "THE PROMISE     Eripsaleen Choir Christmas Concert 2026"
+      "Andromida X Boom Room",
+      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
+      "Teseenaty X Boom Room"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -9815,6 +10159,52 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "ig_entreprenelle_skills_masterclass",
+    "title": "Entreprenelle Female Leaders & Youth Skills Masterclass",
+    "source": "Instagram Feeds",
+    "start_date": "2026-12-24T22:00:47.046746",
+    "end_date": null,
+    "date_display": "Dec 24, 2026 · 01:00 PM",
+    "location": "The Greek Campus, Downtown Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://entreprenelle.com/programs",
+    "ticket_type": "Free Youth Admission / Pre-Registration",
+    "organizer": "Entreprenelle Egypt (@entreprenelle)",
+    "description": "Empowerment and leadership masterclass curated by Entreprenelle targeting aspiring female entrepreneurs and university changemakers. Covers public speaking, pitch deck design, and international career navigation. Target Audience: University students, female founders, and young professionals. Venue Details: The Greek Campus, Downtown Cairo.",
+    "category": "Youth Leadership & Skills Workshops",
+    "aiesec_tags": [
+      "workshop",
+      "skills",
+      "leadership",
+      "development"
+    ],
+    "b2c_score": 7.5,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 11,
+    "clash_details": [
+      "Andromida X Boom Room",
+      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
+      "Teseenaty X Boom Room"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://entreprenelle.com/programs",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Instagram Feeds",
+    "registration_url": "https://entreprenelle.com/programs",
+    "organizer_profile_url": "https://entreprenelle.com",
+    "post_direct_url": "https://entreprenelle.com/programs",
+    "is_social_first": true
   },
   {
     "event_id": "ae_200031077238819",
@@ -9967,7 +10357,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 4,
     "clash_details": [
       "6th Onco Egypt conference",
       "THE PROMISE     Eripsaleen Choir Christmas Concert 2026",
@@ -10010,7 +10400,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
@@ -10072,52 +10462,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "fb_club_de_la_salle_medical_2026",
-    "title": "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-    "source": "Facebook Events",
-    "start_date": "2026-12-26T11:25:11.925196",
-    "end_date": null,
-    "date_display": "Dec 26, 2026 · 10:00 AM",
-    "location": "Club De La Salle, Daher, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://ifmsa.eg/",
-    "ticket_type": "Free Student Enrollment",
-    "organizer": "Club De La Salle Medical Student Committee & IFMSA Egypt",
-    "description": "برنامج تدريبي متقدم يستهدف طلاب كليات الطب والصيدلة والتمريض بمختلف الجامعات المصرية. يركز على مهارات التواصل مع المرضى، الإسعافات الأولية المتقدمة، وإدارة الفرق الطبية التطوعية في القوافل العلاجية.",
-    "category": "Youth Leadership & Skills Workshops",
-    "aiesec_tags": [
-      "workshop",
-      "skills",
-      "leadership",
-      "development"
-    ],
-    "b2c_score": 7.5,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 10,
-    "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Teseenaty X Boom Room"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://ifmsa.eg/",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://ifmsa.eg/",
-    "organizer_profile_url": "https://ifmsa.eg/",
-    "post_direct_url": "https://ifmsa.eg/",
-    "is_social_first": true
-  },
-  {
     "event_id": "ae_200031126316716",
     "title": "THE PROMISE     Eripsaleen Choir Christmas Concert 2026",
     "source": "AllEvents",
@@ -10142,7 +10486,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 4,
     "clash_details": [
       "6th Onco Egypt conference",
       "Christmas Party",
@@ -10226,7 +10570,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
@@ -10269,7 +10613,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 5,
+    "clash_count": 4,
     "clash_details": [
       "6th Onco Egypt conference",
       "Christmas Party",
@@ -10290,10 +10634,56 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "fb_club_de_la_salle_medical_2026",
+    "title": "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
+    "source": "Facebook Events",
+    "start_date": "2026-12-26T22:00:47.046691",
+    "end_date": null,
+    "date_display": "Dec 26, 2026 · 10:00 AM",
+    "location": "Club De La Salle, Daher, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://ifmsa.eg/",
+    "ticket_type": "Free Student Enrollment",
+    "organizer": "Club De La Salle Medical Student Committee & IFMSA Egypt",
+    "description": "برنامج تدريبي متقدم يستهدف طلاب كليات الطب والصيدلة والتمريض بمختلف الجامعات المصرية. يركز على مهارات التواصل مع المرضى، الإسعافات الأولية المتقدمة، وإدارة الفرق الطبية التطوعية في القوافل العلاجية.",
+    "category": "Youth Leadership & Skills Workshops",
+    "aiesec_tags": [
+      "workshop",
+      "skills",
+      "leadership",
+      "development"
+    ],
+    "b2c_score": 7.5,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 11,
+    "clash_details": [
+      "Andromida X Boom Room",
+      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
+      "Teseenaty X Boom Room"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://ifmsa.eg/",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://ifmsa.eg/",
+    "organizer_profile_url": "https://ifmsa.eg/",
+    "post_direct_url": "https://ifmsa.eg/",
+    "is_social_first": true
+  },
+  {
     "event_id": "ig_youth_speak_forum_egypt",
     "title": "Youth Speak Forum Egypt 2026",
     "source": "Instagram Feeds",
-    "start_date": "2026-12-27T11:25:11.925225",
+    "start_date": "2026-12-27T22:00:47.046723",
     "end_date": null,
     "date_display": "Dec 27, 2026 · 10:00 AM",
     "location": "The American University in Cairo (AUC Tahrir Square), Downtown Cairo",
@@ -10315,7 +10705,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major National Activation: Deploy Chapter Delegation, Booth Presence & Global Volunteer Recruitment",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 10,
+    "clash_count": 11,
     "clash_details": [
       "Andromida X Boom Room",
       "Fairouz × Sinatra With Gaby Bishara At Boom Room",
@@ -10333,49 +10723,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "registration_url": "https://eventradar.org.eg/youth-speak-forum",
     "organizer_profile_url": "https://eventradar.org.eg",
     "post_direct_url": "https://eventradar.org.eg/youth-speak-forum",
-    "is_social_first": true
-  },
-  {
-    "event_id": "fb_suez_canal_univ_conf_2026",
-    "title": "The Tenth International Student & Scientific Conference of Suez Canal University",
-    "source": "Facebook Events",
-    "start_date": "2026-12-28T11:25:11.925171",
-    "end_date": null,
-    "date_display": "Dec 28, 2026 · 09:00 AM",
-    "location": "Suez Canal University Grand Conference Complex",
-    "city": "Suez",
-    "country": "Egypt",
-    "url": "http://suez.edu.eg/ar/",
-    "ticket_type": "Free Student Attendance (University ID)",
-    "organizer": "Suez Canal University Scientific Council & Student Union",
-    "description": "Flagship scientific and collegiate gathering convening students from Suez, Ismailia, Port Said, and Cairo. Highlights digital logistics, Suez Canal economic zone career opportunities, and undergraduate environmental research.",
-    "category": "University Conferences & Academic Forums",
-    "aiesec_tags": [
-      "university",
-      "academic",
-      "conference",
-      "campus",
-      "youth"
-    ],
-    "b2c_score": 8.7,
-    "b2c_priority": "HIGH",
-    "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
-    "parallel_org": "Student Union",
-    "clash_warning": false,
-    "clash_count": 0,
-    "clash_details": [],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "http://suez.edu.eg/ar/",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "http://suez.edu.eg/ar/",
-    "organizer_profile_url": "http://suez.edu.eg/ar/",
-    "post_direct_url": "http://suez.edu.eg/ar/",
     "is_social_first": true
   },
   {
@@ -10418,6 +10765,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "fb_suez_canal_univ_conf_2026",
+    "title": "The Tenth International Student & Scientific Conference of Suez Canal University",
+    "source": "Facebook Events",
+    "start_date": "2026-12-28T22:00:47.046645",
+    "end_date": null,
+    "date_display": "Dec 28, 2026 · 09:00 AM",
+    "location": "Suez Canal University Grand Conference Complex",
+    "city": "Suez",
+    "country": "Egypt",
+    "url": "http://suez.edu.eg/ar/",
+    "ticket_type": "Free Student Attendance (University ID)",
+    "organizer": "Suez Canal University Scientific Council & Student Union",
+    "description": "Flagship scientific and collegiate gathering convening students from Suez, Ismailia, Port Said, and Cairo. Highlights digital logistics, Suez Canal economic zone career opportunities, and undergraduate environmental research.",
+    "category": "University Conferences & Academic Forums",
+    "aiesec_tags": [
+      "university",
+      "academic",
+      "conference",
+      "campus",
+      "youth"
+    ],
+    "b2c_score": 8.7,
+    "b2c_priority": "HIGH",
+    "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
+    "parallel_org": "Student Union",
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "http://suez.edu.eg/ar/",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "http://suez.edu.eg/ar/",
+    "organizer_profile_url": "http://suez.edu.eg/ar/",
+    "post_direct_url": "http://suez.edu.eg/ar/",
+    "is_social_first": true
   },
   {
     "event_id": "ae_200031002066454",
@@ -10500,50 +10890,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
-  },
-  {
-    "event_id": "fb_eage26_conference",
-    "title": "e-AGE26 - المؤتمر السنوي السادس عشر للمنظمة العربية لشبكات البحث العلمي والتعليم",
-    "source": "Facebook Events",
-    "start_date": "2026-12-31T11:25:13.966268",
-    "end_date": null,
-    "date_display": "Dec 31, 2026 · 09:30 AM",
-    "location": "Bibliotheca Alexandrina & Alexandria University Conference Center",
-    "city": "Alexandria",
-    "country": "Egypt",
-    "url": "https://asren.net/",
-    "ticket_type": "Free Academic & Student Pass (Registration Required)",
-    "organizer": "ASREN & Egyptian Universities Network (EUN)",
-    "description": "The 16th Annual International Conference on Arab e-Infrastructure in a Global Context (e-AGE26). Gathers university researchers, educational tech innovators, and computer science students to discuss open science, high-performance computing, and AI-assisted scientific research across the Mediterranean and Arab regions.",
-    "category": "Campus & Student Activities",
-    "aiesec_tags": [
-      "campus",
-      "students",
-      "youth",
-      "education"
-    ],
-    "b2c_score": 7.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 2,
-    "clash_details": [
-      "Grand Opening - Meat Fi Ragheef"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://asren.net/",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://asren.net/",
-    "organizer_profile_url": "https://asren.net/",
-    "post_direct_url": "https://asren.net/",
-    "is_social_first": true
   },
   {
     "event_id": "ae_200031069067239",
@@ -10715,6 +11061,50 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "fb_eage26_conference",
+    "title": "e-AGE26 - المؤتمر السنوي السادس عشر للمنظمة العربية لشبكات البحث العلمي والتعليم",
+    "source": "Facebook Events",
+    "start_date": "2026-12-31T22:00:48.351611",
+    "end_date": null,
+    "date_display": "Dec 31, 2026 · 09:30 AM",
+    "location": "Bibliotheca Alexandrina & Alexandria University Conference Center",
+    "city": "Alexandria",
+    "country": "Egypt",
+    "url": "https://asren.net/",
+    "ticket_type": "Free Academic & Student Pass (Registration Required)",
+    "organizer": "ASREN & Egyptian Universities Network (EUN)",
+    "description": "The 16th Annual International Conference on Arab e-Infrastructure in a Global Context (e-AGE26). Gathers university researchers, educational tech innovators, and computer science students to discuss open science, high-performance computing, and AI-assisted scientific research across the Mediterranean and Arab regions.",
+    "category": "Campus & Student Activities",
+    "aiesec_tags": [
+      "campus",
+      "students",
+      "youth",
+      "education"
+    ],
+    "b2c_score": 7.8,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 2,
+    "clash_details": [
+      "Grand Opening - Meat Fi Ragheef"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://asren.net/",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://asren.net/",
+    "organizer_profile_url": "https://asren.net/",
+    "post_direct_url": "https://asren.net/",
+    "is_social_first": true
   },
   {
     "event_id": "ae_200030896521916",
@@ -11546,17 +11936,13 @@ window.AIESEC_INITIAL_EVENTS = [
     "ticket_type": "Free",
     "organizer": "AllEvents Organizer",
     "description": "EDUGATE Cairo 20th Edition is an international universities fair taking place from 1–3 February 2027 at Royal Maxim Palace Kempinski, Cairo.",
-    "category": "Campus & Student Activities",
+    "category": "General Event",
     "aiesec_tags": [
-      "campus",
-      "students",
-      "youth",
-      "education",
       "general"
     ],
-    "b2c_score": 7.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": false,
     "clash_count": 0,
@@ -11904,45 +12290,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "eb_3150974705",
-    "title": "Great Pyramids & Full-Board Nile Cruise ✈️ Flights Included",
-    "source": "Eventbrite",
-    "start_date": "2027-03-09T00:00:00",
-    "end_date": "2027-03-16T00:00:00",
-    "date_display": "Mar 09, 2027 · 12:00 AM",
-    "location": "Cairo International Airport",
-    "city": "Giza",
-    "country": "Egypt",
-    "url": "https://www.eventbrite.com/e/great-pyramids-full-board-nile-cruise-flights-included-registration-2003273556133",
-    "ticket_type": "Paid / Registration",
-    "organizer": "Eventbrite Organizer",
-    "description": "Experience Egypt in 9 Days, option to extend stay.",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": false,
-    "clash_count": 0,
-    "clash_details": [],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.eventbrite.com/e/great-pyramids-full-board-nile-cruise-flights-included-registration-2003273556133",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
     "event_id": "ae_200031148158357",
     "title": "عيدالفطرالمبارك",
     "source": "AllEvents",
@@ -11973,6 +12320,45 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/alexandria/عيدالفطرالمبارك/200031148158357",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "eb_3150974705",
+    "title": "Great Pyramids & Full-Board Nile Cruise ✈️ Flights Included",
+    "source": "Eventbrite",
+    "start_date": "2027-03-09T00:00:00",
+    "end_date": "2027-03-16T00:00:00",
+    "date_display": "Mar 09, 2027 · 12:00 AM",
+    "location": "Cairo International Airport",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://www.eventbrite.com/e/great-pyramids-full-board-nile-cruise-flights-included-registration-2003273556133",
+    "ticket_type": "Paid / Registration",
+    "organizer": "Eventbrite Organizer",
+    "description": "Experience Egypt in 9 Days, option to extend stay.",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.eventbrite.com/e/great-pyramids-full-board-nile-cruise-flights-included-registration-2003273556133",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
