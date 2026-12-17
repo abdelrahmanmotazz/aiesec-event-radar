@@ -1,5 +1,5 @@
 // Auto-generated Event Radar Events Data
-window.RADAR_DATASET_VERSION = '2026-12-17_0911';
+window.RADAR_DATASET_VERSION = '2026-12-17_1931';
 window.AIESEC_INITIAL_EVENTS = [
   {
     "event_id": "ae_200031106221454",
@@ -24,11 +24,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -67,11 +67,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -131,6 +131,90 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_2600031129359850",
+    "title": "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+    "source": "AllEvents",
+    "start_date": "2026-12-17T08:30:00",
+    "end_date": null,
+    "date_display": "Thu, 17 Dec • 08:30 AM + 74 more",
+    "location": "Hurghada Meet Point",
+    "city": "Hurghada",
+    "country": "Egypt",
+    "url": "https://allevents.in/hurghada/hurghada-royal-seascope-submarine-cruise-with-snorkel-stop/2600031129359850",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 3,
+    "clash_details": [
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/hurghada/hurghada-royal-seascope-submarine-cruise-with-snorkel-stop/2600031129359850",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_2600031129361502",
+    "title": "From El Gouna Royal Seascope Submarine with Snorkel Stop",
+    "source": "AllEvents",
+    "start_date": "2026-12-17T08:30:00",
+    "end_date": null,
+    "date_display": "Thu, 17 Dec • 08:30 AM + 77 more",
+    "location": "Hurghada Marina",
+    "city": "Hurghada",
+    "country": "Egypt",
+    "url": "https://allevents.in/hurghada/from-el-gouna-royal-seascope-submarine-with-snorkel-stop/2600031129361502",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 3,
+    "clash_details": [
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "Hurghada Dolphin World Show with Walruses and Pickup"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/hurghada/from-el-gouna-royal-seascope-submarine-with-snorkel-stop/2600031129361502",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ae_200030067779246",
     "title": "10th Annual Conference of Al Azhar Orthopaedic Surgery",
     "source": "AllEvents",
@@ -138,7 +222,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 09:00 AM",
     "location": "Hilton Cairo Grand Nile (Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/10th-annual-conference-of-al-azhar-orthopaedic-surgery/200030067779246",
     "ticket_type": "Registration / Tickets",
@@ -155,7 +239,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "Prime Derma Quest  First Edition 2026",
       "machtech exhibition",
@@ -183,7 +267,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 09:00 AM",
     "location": "Gewan Hotel Cairo",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/prime-derma-quest-first-edition-2026/200031291679755",
     "ticket_type": "Registration / Tickets",
@@ -200,7 +284,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "machtech exhibition",
@@ -291,9 +375,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 6,
     "clash_details": [
-      "Board Game Night",
-      "NewGame Game Night — Heliopolis (Urban Court)",
-      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)"
+      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)",
+      "Board Game House",
+      "🌍German Speaking Practice (Daily & Free)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -317,7 +401,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 10:00 AM",
     "location": "Al Manara international Conferences Center مركز المنارة للمؤتمرات الدولية",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/machtech-exhibition/200031298316144",
     "ticket_type": "Registration / Tickets",
@@ -332,7 +416,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -377,9 +461,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -396,6 +480,48 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_2600031129346519",
+    "title": "Hurghada Dolphin World Show with Walruses and Pickup",
+    "source": "AllEvents",
+    "start_date": "2026-12-17T10:30:00",
+    "end_date": null,
+    "date_display": "Thu, 17 Dec • 10:30 AM + 39 more",
+    "location": "Dolphin World Show",
+    "city": "Hurghada",
+    "country": "Egypt",
+    "url": "https://allevents.in/hurghada/hurghada-dolphin-world-show-with-walruses-and-pickup/2600031129346519",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 3,
+    "clash_details": [
+      "Hurghada Royal Seascope Submarine Cruise with Snorkel Stop",
+      "From El Gouna Royal Seascope Submarine with Snorkel Stop"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/hurghada/hurghada-dolphin-world-show-with-walruses-and-pickup/2600031129346519",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ae_200031304104624",
     "title": "AirTech 2026",
     "source": "AllEvents",
@@ -403,7 +529,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 11:00 AM",
     "location": "Egypt International Exhibitions Center  مركز مصر للمعارض الدولية",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/كل-حلول-الهواء-المضغوط-في-مكان-واحد-معرض-airtech-2026-في-انتظاركم/200031304104624",
     "ticket_type": "Registration / Tickets",
@@ -418,7 +544,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -439,6 +565,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_2600031129362308",
+    "title": "Cairo Explore Al-Hakim Mosque with Local Guide",
+    "source": "AllEvents",
+    "start_date": "2026-12-17T12:00:00",
+    "end_date": null,
+    "date_display": "Thu, 17 Dec • 12:00 PM + 74 more",
+    "location": "Al-Hakim Mosque Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/cairo-explore-al-hakim-mosque-with-local-guide/2600031129362308",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 33,
+    "clash_details": [
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/cairo-explore-al-hakim-mosque-with-local-guide/2600031129362308",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ae_200031262675218",
     "title": "Open Day",
     "source": "AllEvents",
@@ -446,7 +615,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 12:00 PM",
     "location": "القاهرة مدينة نصر مكرم عبيد",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/open-day/200031262675218",
     "ticket_type": "Registration / Tickets",
@@ -461,7 +630,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -473,49 +642,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://allevents.in/cairo/open-day/200031262675218",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "mu_3240212286",
-    "title": "Cairo board games - Heliopolis",
-    "source": "Meetup, AllEvents",
-    "start_date": "2026-12-17T13:00:00",
-    "end_date": null,
-    "date_display": "Dec 17, 2026 · 01:00 PM",
-    "location": "alkokh الكوخ - korba heliopolis",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.meetup.com/cairo-board-games/events/317834689/",
-    "ticket_type": "Free",
-    "organizer": "Cairo Board Games",
-    "description": "let's play board games and socialize fee 150 egp\n\nlocation elkokh cafe\n\nhttps://maps.app.goo.gl/wZCCYe57FVStymx8A\n\nFor any enquiries call me 01142661053\n\nplease join our whatsapp [https://chat.whatsapp.com/FZu1rATgKIg4fui71ZDUhn](https://chat.whatsapp.com/FZu1rATgKIg4fui71ZDUhn)\n[https://www.faceboo",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 21,
-    "clash_details": [
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat",
-      "El Leila El Kebira X Teatro 90"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": "01142661053",
-    "proof_url": "https://www.meetup.com/cairo-board-games/events/317834689/",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -552,9 +678,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering",
-      "Goethe-Chor in Concert"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -578,7 +704,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 03:00 PM",
     "location": "Cairo-Suez Road, Opposite Madinaty and SARAI, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Suez",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/christmas-carnival-at-belvedere-international-school-cairo/200031278985905",
     "ticket_type": "Registration / Tickets",
@@ -592,13 +718,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 19,
-    "clash_details": [
-      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
-      "Prime Derma Quest  First Edition 2026",
-      "machtech exhibition"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -638,9 +760,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 6,
     "clash_details": [
-      "🗣️ English Speaking Practice - Professional Host!",
-      "Board Game Night",
-      "NewGame Game Night — Heliopolis (Urban Court)"
+      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)",
+      "Board Game House",
+      "🗣️ English Speaking Practice - Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -683,9 +805,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 6,
     "clash_details": [
-      "🗣️ English Speaking Practice - Professional Host!",
-      "NewGame Game Night — Heliopolis (Urban Court)",
-      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)"
+      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)",
+      "Board Game House",
+      "🗣️ English Speaking Practice - Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -729,9 +851,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering",
-      "Goethe-Chor in Concert"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -772,11 +894,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 7,
     "clash_details": [
-      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
-      "Prime Derma Quest  First Edition 2026",
-      "machtech exhibition"
+      "Egypt Azure Community— TBD",
+      "DevFest Cairo 2026",
+      "Connect beyond small talk | The Psychology circle & community"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -819,9 +941,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 6,
     "clash_details": [
-      "🗣️ English Speaking Practice - Professional Host!",
-      "Board Game Night",
-      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)"
+      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)",
+      "Board Game House",
+      "🗣️ English Speaking Practice - Professional Host!"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -864,9 +986,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "Goethe-Chor in Concert"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -905,11 +1027,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Siwa Retreat",
-      "El Leila El Kebira X Teatro 90"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -933,7 +1055,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 07:00 PM",
     "location": "Hilton Cairo Grand Nile (Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/2nd-annual-conference-of-interstitial-lung-diseases-2026/200031281561024",
     "ticket_type": "Registration / Tickets",
@@ -948,7 +1070,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -995,9 +1117,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups",
+      "Stand-up Comedy Showcase x Saeed Saleh Theater (Alexandria)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1038,11 +1160,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "El Leila El Kebira X Teatro 90"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1066,7 +1188,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 17 Dec, 2026 - 08:00 PM",
     "location": "El Bab Art Hub",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/judgement-anathema-tribute/200031249925800",
     "ticket_type": "Registration / Tickets",
@@ -1081,7 +1203,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -1124,11 +1246,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1169,11 +1291,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1214,11 +1336,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 7,
     "clash_details": [
-      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
-      "Prime Derma Quest  First Edition 2026",
-      "machtech exhibition"
+      "Egypt Azure Community— TBD",
+      "DevFest Cairo 2026",
+      "Connect beyond small talk | The Psychology circle & community"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1227,6 +1349,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_phone": "16826",
     "proof_url": "https://www.ticketsmarche.com/event/9911",
     "proof_type": "Ticketsmarche Verified Registry",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_200031306153451",
+    "title": "Cairo board games - Heliopolis",
+    "source": "AllEvents, Meetup",
+    "start_date": "2026-12-17T23:16:00",
+    "end_date": null,
+    "date_display": "Thu, 17 Dec, 2026 - 11:16 PM",
+    "location": "El Korba, Heliopolis, Cairo.",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/cairo-board-games-heliopolis/200031306153451",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "let's play board games and socialize fee 150 egp\n\nlocation elkokh cafe\n\nhttps://maps.app.goo.gl/wZCCYe57FVStymx8A\n\nFor any enquiries call me 01142661053\n\nplease join our whatsapp [https://chat.whatsapp.com/FZu1rATgKIg4fui71ZDUhn](https://chat.whatsapp.com/FZu1rATgKIg4fui71ZDUhn)\n[https://www.faceboo",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 33,
+    "clash_details": [
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": "01142661053",
+    "proof_url": "https://allevents.in/cairo/cairo-board-games-heliopolis/200031306153451",
+    "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
     "registration_url": null,
@@ -1257,11 +1422,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 7,
     "clash_details": [
-      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
-      "Prime Derma Quest  First Edition 2026",
-      "machtech exhibition"
+      "Egypt Azure Community— TBD",
+      "DevFest Cairo 2026",
+      "Connect beyond small talk | The Psychology circle & community"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1285,7 +1450,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 18 Dec, 2026 - 02:00 AM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/celebrating-the-life-and-legacy-of-professor-ali-abdel-gadir-ali/200031003689157",
     "ticket_type": "Registration / Tickets",
@@ -1300,7 +1465,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -1345,9 +1510,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "GenAI Hacks for Founders and Startups",
+      "Stand-up Comedy Showcase x Saeed Saleh Theater (Alexandria)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1386,7 +1551,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
       "SCUOLA DI MAGIA SENZA TEMPO",
@@ -1414,7 +1579,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 18 Dec, 2026 - 10:00 AM",
     "location": "Collège du Sacré-Cœur - Le Caire",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/christmas-camp-2026/200031087540734",
     "ticket_type": "Registration / Tickets",
@@ -1429,7 +1594,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -1450,7 +1615,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_755949125",
+    "event_id": "mu_1637868231",
     "title": "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)",
     "source": "Meetup",
     "start_date": "2026-12-18T16:00:00",
@@ -1476,9 +1641,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 6,
     "clash_details": [
+      "Board Game House",
       "🗣️ English Speaking Practice - Professional Host!",
-      "Board Game Night",
-      "NewGame Game Night — Heliopolis (Urban Court)"
+      "🌍German Speaking Practice (Daily & Free)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1495,52 +1660,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3602286067",
-    "title": "Egypt Azure Community— TBD",
-    "source": "Meetup",
-    "start_date": "2026-12-18T17:00:00",
-    "end_date": null,
-    "date_display": "Dec 18, 2026 · 05:00 PM",
-    "location": "TBA",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.meetup.com/egyptazurecommunity/events/317052213/",
-    "ticket_type": "Free",
-    "organizer": "Egypt Azure Community",
-    "description": "Join Egypt Azure Community for a hands-on workshop focusing on mastering cloud computing with Microsoft Azure. In this session, you will learn how to leverage Azure services to build and scale technology startups effectively. The workshop will cover topics such as Office 365 integration, cloud compu",
-    "category": "Youth Leadership & Skills Workshops",
-    "aiesec_tags": [
-      "workshop",
-      "training",
-      "skills"
-    ],
-    "b2c_score": 6.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 21,
-    "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.meetup.com/egyptazurecommunity/events/317052213/",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
-    "event_id": "mu_932890286",
+    "event_id": "mu_2580545829",
     "title": "GenAI Hacks for Founders and Startups",
     "source": "Meetup",
     "start_date": "2026-12-18T17:00:00",
@@ -1566,9 +1686,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "Stand-up Comedy Showcase x Saeed Saleh Theater (Alexandria)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -1576,6 +1696,51 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": null,
     "organizer_phone": null,
     "proof_url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "mu_3809853262",
+    "title": "Egypt Azure Community— TBD",
+    "source": "Meetup",
+    "start_date": "2026-12-18T17:00:00",
+    "end_date": null,
+    "date_display": "Dec 18, 2026 · 05:00 PM",
+    "location": "TBA",
+    "city": "Giza",
+    "country": "Egypt",
+    "url": "https://www.meetup.com/egyptazurecommunity/events/317052213/",
+    "ticket_type": "Free",
+    "organizer": "Egypt Azure Community",
+    "description": "Join Egypt Azure Community for a hands-on workshop focusing on mastering cloud computing with Microsoft Azure. In this session, you will learn how to leverage Azure services to build and scale technology startups effectively. The workshop will cover topics such as Office 365 integration, cloud compu",
+    "category": "Youth Leadership & Skills Workshops",
+    "aiesec_tags": [
+      "workshop",
+      "training",
+      "skills"
+    ],
+    "b2c_score": 6.8,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 7,
+    "clash_details": [
+      "DevFest Cairo 2026",
+      "Connect beyond small talk | The Psychology circle & community",
+      "Mohamed Fawzi's Play"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.meetup.com/egyptazurecommunity/events/317052213/",
     "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -1607,7 +1772,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "La Citt dei Supereroi",
       "SCUOLA DI MAGIA SENZA TEMPO",
@@ -1635,7 +1800,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 18 Dec, 2026 - 08:00 PM",
     "location": "10 Etehad El Mohamein St, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/open-mic-room-grdn-city/200031118817610",
     "ticket_type": "Registration / Tickets",
@@ -1650,7 +1815,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -1693,11 +1858,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1736,11 +1901,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1779,11 +1944,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1824,9 +1989,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1865,11 +2030,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1908,11 +2073,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1953,11 +2118,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -1996,7 +2161,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "La Citt dei Supereroi",
       "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
@@ -2024,7 +2189,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 19 Dec, 2026 - 04:00 AM",
     "location": "Ain Shams",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/christmas-carol/200031142529419",
     "ticket_type": "Registration / Tickets",
@@ -2039,7 +2204,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -2060,14 +2225,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3455424816",
+    "event_id": "mu_947442205",
     "title": "DevFest Cairo 2026",
     "source": "Meetup, AllEvents",
     "start_date": "2026-12-19T07:00:00",
     "end_date": null,
     "date_display": "Dec 19, 2026 · 07:00 AM",
     "location": "The GrEEK Campus Downtown",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/gdgcairo/events/315640597/",
     "ticket_type": "Free",
@@ -2082,11 +2247,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 7,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "Egypt Azure Community— TBD",
+      "Connect beyond small talk | The Psychology circle & community",
+      "Mohamed Fawzi's Play"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2110,7 +2275,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 19 Dec, 2026 - 08:00 AM",
     "location": "Ain Shams University جامعة عين شمس",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/ultrasound-guided-procedures-course/200030838990849",
     "ticket_type": "Registration / Tickets",
@@ -2128,7 +2293,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -2175,9 +2340,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2216,7 +2381,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "La Citt dei Supereroi",
       "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
@@ -2244,7 +2409,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 19 Dec, 2026 - 09:30 AM",
     "location": "Wadi Degla Protectorates",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/sound-of-silence-r7/200031281560115",
     "ticket_type": "Registration / Tickets",
@@ -2259,7 +2424,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -2302,7 +2467,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "La Citt dei Supereroi",
       "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
@@ -2345,7 +2510,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "La Citt dei Supereroi",
       "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
@@ -2366,7 +2531,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_4027467806",
+    "event_id": "mu_4193220997",
     "title": "Board Game House",
     "source": "Meetup",
     "start_date": "2026-12-19T15:00:00",
@@ -2390,9 +2555,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 6,
     "clash_details": [
+      "NewGame Game Night — Nasr City (Alia Lounge & Chef Mo)",
       "🗣️ English Speaking Practice - Professional Host!",
-      "Board Game Night",
-      "NewGame Game Night — Heliopolis (Urban Court)"
+      "🌍German Speaking Practice (Daily & Free)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2433,11 +2598,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2454,14 +2619,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_930994243",
+    "event_id": "mu_2021740261",
     "title": "Connect beyond small talk | The Psychology circle & community",
     "source": "Meetup",
     "start_date": "2026-12-19T17:00:00",
     "end_date": null,
     "date_display": "Dec 19, 2026 · 05:00 PM",
     "location": "TBA",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/cairo-psychology-collective-explore-yourself-connect-w-oth/events/317726609/",
     "ticket_type": "Free",
@@ -2476,11 +2641,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 7,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "Egypt Azure Community— TBD",
+      "DevFest Cairo 2026",
+      "Mohamed Fawzi's Play"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2521,9 +2686,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2547,7 +2712,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 19 Dec, 2026 - 08:00 PM",
     "location": "10 Etehad El Mohamein St, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/fayrouz-tunes-at-room-garden-city/200031122547549",
     "ticket_type": "Registration / Tickets",
@@ -2562,7 +2727,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 33,
     "clash_details": [
       "10th Annual Conference of Al Azhar Orthopaedic Surgery",
       "Prime Derma Quest  First Edition 2026",
@@ -2607,9 +2772,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2648,11 +2813,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2691,11 +2856,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2736,11 +2901,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2779,11 +2944,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 19,
+    "clash_count": 7,
     "clash_details": [
-      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
-      "Prime Derma Quest  First Edition 2026",
-      "machtech exhibition"
+      "Egypt Azure Community— TBD",
+      "DevFest Cairo 2026",
+      "Connect beyond small talk | The Psychology circle & community"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2792,6 +2957,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_phone": "16826",
     "proof_url": "https://www.ticketsmarche.com/event/mohamed-fawzy_9559",
     "proof_type": "Ticketsmarche Verified Registry",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "ae_100002005952014474",
+    "title": "Giallo Montecastrilli  Forbici rasoi e... misteri",
+    "source": "AllEvents",
+    "start_date": "2026-12-20T17:00:00",
+    "end_date": null,
+    "date_display": "Sun, 20 Dec • 05:00 PM",
+    "location": "Massinelli Barberia & Co.",
+    "city": "Assiut",
+    "country": "Egypt",
+    "url": "https://allevents.in/montecastrilli/giallo-montecastrilli-forbici-rasoi-e-misteri/100002005952014474",
+    "ticket_type": "Free",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 8,
+    "clash_details": [
+      "La Citt dei Supereroi",
+      "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
+      "SCUOLA DI MAGIA SENZA TEMPO"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/montecastrilli/giallo-montecastrilli-forbici-rasoi-e-misteri/100002005952014474",
+    "proof_type": "Official Organizer Announcement",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
     "registration_url": null,
@@ -2822,7 +3030,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 7,
+    "clash_count": 8,
     "clash_details": [
       "La Citt dei Supereroi",
       "ROADSHOW IL FUTURO SI COLTIVA INSIEME",
@@ -2867,9 +3075,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 12,
     "clash_details": [
-      "🥨German Language Practice (Daily)",
-      "🗣️ English Practice | Meet Friends (Professional Host)",
-      "PyDataVE #29 - #DataEngineering & #MLEngineering"
+      "Goethe-Chor in Concert",
+      "MACTECH  Visit",
+      "GenAI Hacks for Founders and Startups"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2908,11 +3116,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 21,
+    "clash_count": 33,
     "clash_details": [
-      "Cairo board games - Heliopolis",
-      "Cairo Art Book Fair Edition #5",
-      "Siwa Retreat"
+      "10th Annual Conference of Al Azhar Orthopaedic Surgery",
+      "Prime Derma Quest  First Edition 2026",
+      "machtech exhibition"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -2929,6 +3137,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_200031100171708",
+    "title": "Your daily dose of Quraan",
+    "source": "AllEvents",
+    "start_date": "2026-12-21T13:00:00",
+    "end_date": null,
+    "date_display": "Mon, 21 Dec • 01:00 PM + 1 more",
+    "location": "Cairo, Cairo, Cairo Governorate, Egypt",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/your-daily-dose-of-quraan/200031100171708",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 23,
+    "clash_details": [
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening",
+      "Andromida X Boom Room"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/your-daily-dose-of-quraan/200031100171708",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ae_200031200892133",
     "title": "AX Summit Egypt 2026  From CX to AX",
     "source": "AllEvents",
@@ -2936,7 +3187,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 21 Dec, 2026 - 03:00 PM",
     "location": "Ramses Hilton (1115 Corniche El Nile, Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/ax-summit-egypt-2026-from-cx-to-ax/200031200892133",
     "ticket_type": "Registration / Tickets",
@@ -2954,11 +3205,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major National Activation: Deploy Chapter Delegation, Booth Presence & Global Volunteer Recruitment",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk",
-      "6th Onco Egypt conference"
+      "Andromida X Boom Room"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -2975,7 +3226,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1608490928",
+    "event_id": "mu_2096218351",
     "title": "Soul Circle · Finding our inner light",
     "source": "Meetup",
     "start_date": "2026-12-21T17:30:00",
@@ -3064,7 +3315,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 21 Dec, 2026 - 08:00 PM",
     "location": "Basilique  Notre Dame d’Heliopolis-BND.H “in tempori Covid-19”",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/emmanuel-christmas-prayer-evening/200031211829342",
     "ticket_type": "Registration / Tickets",
@@ -3079,11 +3330,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Komedy Koshk",
-      "6th Onco Egypt conference"
+      "Andromida X Boom Room"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3122,11 +3373,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema",
-      "Teseenaty X Boom Room"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3165,11 +3416,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Komedy Koshk",
+      "Nuweiba 3 Days Adventure",
+      "Masr betdhak - 25 Dec"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3208,11 +3459,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Gat Saleema",
-      "Teseenaty X Boom Room"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3251,11 +3502,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "6th Onco Egypt conference"
+      "Nuweiba 3 Days Adventure",
+      "Masr betdhak - 25 Dec",
+      "Christmas fel Disco - Bakir - Disco Misr"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3279,7 +3530,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 23 Dec, 2026 - 10:00 AM",
     "location": "Hilton Cairo Grand Nile (Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/6th-onco-egypt-conference/200031099498358",
     "ticket_type": "Registration / Tickets",
@@ -3296,11 +3547,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3339,11 +3590,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Teseenaty X Boom Room"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3367,7 +3618,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 23 Dec, 2026 - 07:00 PM",
     "location": "مسرح الأنبا رويس",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/praise-team-christmas-concert-follow-the-star-احتفال-فريق-التسبيح-بالكريسماس-2026/200031154078321",
     "ticket_type": "Registration / Tickets",
@@ -3384,11 +3635,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3427,11 +3678,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3513,11 +3764,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3556,11 +3807,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3599,11 +3850,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -3665,14 +3916,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1659963000",
+    "event_id": "mu_2897384110",
     "title": "Nuweiba 3 Days Adventure",
     "source": "Meetup",
     "start_date": "2026-12-24T20:30:00",
     "end_date": null,
     "date_display": "Dec 24, 2026 · 08:30 PM",
     "location": "Tahrir Square",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/greencampegypt/events/315322040/",
     "ticket_type": "Free",
@@ -3687,11 +3938,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 8,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Komedy Koshk",
+      "Masr betdhak - 25 Dec",
+      "Christmas fel Disco - Bakir - Disco Misr"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3776,11 +4027,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3840,52 +4091,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "fb_make_friends_cairo_2026",
-    "title": "Cairo International Youth Language & Cultural Exchange Night",
-    "source": "Facebook Events",
-    "start_date": "2026-12-25T09:11:33.090307",
-    "end_date": null,
-    "date_display": "Dec 25, 2026 · 07:30 PM",
-    "location": "Zamalek Youth Cultural Lounge, 26th of July Corridor, Zamalek, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.facebook.com/groups/cairomakefriends",
-    "ticket_type": "Free Admission / Open to All Youth",
-    "organizer": "Make Friends Cairo Youth Community (@cairomakefriends)",
-    "description": "The most active youth and international student cultural exchange gathering in Greater Cairo. Convenes university students, foreign exchange delegates, language learners, and young professionals for cross-cultural dialogues and networking in Zamalek.",
-    "category": "Campus & Student Activities",
-    "aiesec_tags": [
-      "campus",
-      "students",
-      "youth",
-      "education"
-    ],
-    "b2c_score": 7.8,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 15,
-    "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.facebook.com/groups/cairomakefriends",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://www.facebook.com/groups/cairomakefriends",
-    "organizer_profile_url": "https://www.facebook.com/groups/cairomakefriends",
-    "post_direct_url": "https://www.facebook.com/groups/cairomakefriends",
-    "is_social_first": true
-  },
-  {
     "event_id": "ae_200030742006533",
     "title": "Clayton bazar",
     "source": "AllEvents",
@@ -3936,7 +4141,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 25 Dec, 2026 - 06:00 PM",
     "location": "Archangel Michael Church Toson",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/christmas-festival-2027-عَجِيبًا،-مُشِيرًا/200031220145826",
     "ticket_type": "Registration / Tickets",
@@ -3951,11 +4156,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -3979,7 +4184,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 25 Dec, 2026 - 07:00 PM",
     "location": "Hurghada",
-    "city": "Giza",
+    "city": "Hurghada",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/christmas-party/200031114171901",
     "ticket_type": "Registration / Tickets",
@@ -3996,11 +4201,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 4,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Silvestersafari gypten 202627",
+      "Christmas Wreck Mania",
+      "NEW YEARS Trip"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4015,6 +4220,52 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_profile_url": null,
     "post_direct_url": null,
     "is_social_first": false
+  },
+  {
+    "event_id": "fb_make_friends_cairo_2026",
+    "title": "Cairo International Youth Language & Cultural Exchange Night",
+    "source": "Facebook Events",
+    "start_date": "2026-12-25T19:30:56.341462",
+    "end_date": null,
+    "date_display": "Dec 25, 2026 · 07:30 PM",
+    "location": "Zamalek Youth Cultural Lounge, 26th of July Corridor, Zamalek, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.facebook.com/groups/cairomakefriends",
+    "ticket_type": "Free Admission / Open to All Youth",
+    "organizer": "Make Friends Cairo Youth Community (@cairomakefriends)",
+    "description": "The most active youth and international student cultural exchange gathering in Greater Cairo. Convenes university students, foreign exchange delegates, language learners, and young professionals for cross-cultural dialogues and networking in Zamalek.",
+    "category": "Campus & Student Activities",
+    "aiesec_tags": [
+      "campus",
+      "students",
+      "youth",
+      "education"
+    ],
+    "b2c_score": 7.8,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 23,
+    "clash_details": [
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.facebook.com/groups/cairomakefriends",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://www.facebook.com/groups/cairomakefriends",
+    "organizer_profile_url": "https://www.facebook.com/groups/cairomakefriends",
+    "post_direct_url": "https://www.facebook.com/groups/cairomakefriends",
+    "is_social_first": true
   },
   {
     "event_id": "tm_Christmas_meeting_9867",
@@ -4039,11 +4290,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4082,11 +4333,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4125,11 +4376,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Komedy Koshk",
+      "Nuweiba 3 Days Adventure",
+      "Christmas fel Disco - Bakir - Disco Misr"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4168,11 +4419,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4213,11 +4464,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Komedy Koshk",
+      "Nuweiba 3 Days Adventure",
+      "Masr betdhak - 25 Dec"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4256,8 +4507,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 4,
     "clash_details": [
+      "Christmas Party",
       "Christmas Wreck Mania",
       "NEW YEARS Trip"
     ],
@@ -4343,11 +4595,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Low Priority B2C / Evaluate solely for B2B Corporate Sponsorship",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Komedy Koshk",
+      "Nuweiba 3 Days Adventure",
+      "Masr betdhak - 25 Dec"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4474,8 +4726,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 4,
     "clash_details": [
+      "Christmas Party",
       "Silvestersafari gypten 202627",
       "NEW YEARS Trip"
     ],
@@ -4501,7 +4754,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 26 Dec, 2026 - 06:00 PM",
     "location": "مسرح كنيسة الملاك الجليل ميخائيل بطوسون",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-promise-الوعد-eripsaleen-choir-christmas-concert-2026/200031126316716",
     "ticket_type": "Registration / Tickets",
@@ -4518,11 +4771,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4561,8 +4814,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 4,
     "clash_details": [
+      "Christmas Party",
       "Silvestersafari gypten 202627",
       "Christmas Wreck Mania"
     ],
@@ -4603,11 +4857,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4646,11 +4900,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Komedy Koshk",
+      "Nuweiba 3 Days Adventure",
+      "Masr betdhak - 25 Dec"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4732,11 +4986,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 8,
     "clash_details": [
-      "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Komedy Koshk",
+      "Nuweiba 3 Days Adventure",
+      "Masr betdhak - 25 Dec"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4803,7 +5057,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 27 Dec, 2026 - 07:00 PM",
     "location": "BoomRoom EG",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/vyrus-and-pocket-music-school/200031211830043",
     "ticket_type": "Registration / Tickets",
@@ -4818,11 +5072,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4846,7 +5100,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 27 Dec, 2026 - 08:00 PM",
     "location": "10 Etehad El Mohamein St, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/no-pressure-special-edition-at-room-garden-city/200031279862012",
     "ticket_type": "Registration / Tickets",
@@ -4861,11 +5115,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 16,
+    "clash_count": 23,
     "clash_details": [
+      "Your daily dose of Quraan",
       "AX Summit Egypt 2026  From CX to AX",
-      "Emmanuel Christmas Prayer Evening",
-      "Komedy Koshk"
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -4904,11 +5158,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 15,
+    "clash_count": 23,
     "clash_details": [
-      "Andromida X Boom Room",
-      "Fairouz × Sinatra With Gaby Bishara At Boom Room",
-      "Gat Saleema"
+      "Your daily dose of Quraan",
+      "AX Summit Egypt 2026  From CX to AX",
+      "Emmanuel Christmas Prayer Evening"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -4967,14 +5221,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_3331137142",
+    "event_id": "mu_2190045881",
     "title": "Improve Your Public Speaking - in Maadi",
     "source": "Meetup",
     "start_date": "2026-12-28T17:00:00",
     "end_date": null,
     "date_display": "Dec 28, 2026 · 05:00 PM",
     "location": "Bio Geometry Consulting Ltd.",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/cairotmclub/events/317701000/",
     "ticket_type": "Free",
@@ -4993,11 +5247,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Partner Outreach with Toastmasters: Joint Activation / PR Collaboration",
     "parallel_org": "Toastmasters",
     "clash_warning": true,
-    "clash_count": 13,
+    "clash_count": 10,
     "clash_details": [
-      "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
-      "CJC Soma NYE Package"
+      "Akram Atef & Mira Wagih (Seated)",
+      "The Last Laugh",
+      "🏜 Saint Catherine Adventure from Cairo in Sinai Egypt"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5036,11 +5290,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 10,
     "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
       "The Last Laugh",
-      "shoulder mri",
-      "New Years Eve party 2026 at Nefertari Pyramids Inn Hotel"
+      "🏜 Saint Catherine Adventure from Cairo in Sinai Egypt"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5057,54 +5311,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "fb_bue_youth_leadership_2026",
-    "title": "BUE Youth Executive Leadership & Entrepreneurship Forum",
-    "source": "Facebook Events",
-    "start_date": "2026-12-29T09:11:33.090281",
-    "end_date": null,
-    "date_display": "Dec 29, 2026 · 01:00 PM",
-    "location": "BUE The British University in Egypt, El Shorouk City, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://www.bue.edu.eg/",
-    "ticket_type": "Registration Required / Certificate of Completion",
-    "organizer": "The British University in Egypt (BUE) Student Union & Business Faculty",
-    "description": "Interactive youth executive leadership and entrepreneurship forum hosted at BUE campus in El Shorouk. Designed for business, law, engineering, and economics undergraduates seeking executive decision-making frameworks, startup incubation, and international career readiness.",
-    "category": "University Conferences & Academic Forums",
-    "aiesec_tags": [
-      "university",
-      "academic",
-      "conference",
-      "campus",
-      "youth"
-    ],
-    "b2c_score": 8.7,
-    "b2c_priority": "HIGH",
-    "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
-    "parallel_org": "Student Union",
-    "clash_warning": true,
-    "clash_count": 13,
-    "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
-      "CJC Soma NYE Package"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://www.facebook.com/thebritishuniversityinegypt",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://www.bue.edu.eg/",
-    "organizer_profile_url": "https://www.facebook.com/thebritishuniversityinegypt",
-    "post_direct_url": "https://www.facebook.com/thebritishuniversityinegypt",
-    "is_social_first": true
-  },
-  {
-    "event_id": "mu_436800692",
+    "event_id": "mu_3912575563",
     "title": "Cairo Toastmasters Meeting - Develop your public speaking in Tagamo3!",
     "source": "Meetup",
     "start_date": "2026-12-29T17:00:00",
@@ -5150,6 +5357,53 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "fb_bue_youth_leadership_2026",
+    "title": "BUE Youth Executive Leadership & Entrepreneurship Forum",
+    "source": "Facebook Events",
+    "start_date": "2026-12-29T19:30:56.341431",
+    "end_date": null,
+    "date_display": "Dec 29, 2026 · 01:00 PM",
+    "location": "BUE The British University in Egypt, El Shorouk City, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.bue.edu.eg/",
+    "ticket_type": "Registration Required / Certificate of Completion",
+    "organizer": "The British University in Egypt (BUE) Student Union & Business Faculty",
+    "description": "Interactive youth executive leadership and entrepreneurship forum hosted at BUE campus in El Shorouk. Designed for business, law, engineering, and economics undergraduates seeking executive decision-making frameworks, startup incubation, and international career readiness.",
+    "category": "University Conferences & Academic Forums",
+    "aiesec_tags": [
+      "university",
+      "academic",
+      "conference",
+      "campus",
+      "youth"
+    ],
+    "b2c_score": 8.7,
+    "b2c_priority": "HIGH",
+    "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
+    "parallel_org": "Student Union",
+    "clash_warning": true,
+    "clash_count": 13,
+    "clash_details": [
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package",
+      "Tamer Hosny at COCOYA New Years Eve -1"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://www.facebook.com/thebritishuniversityinegypt",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://www.bue.edu.eg/",
+    "organizer_profile_url": "https://www.facebook.com/thebritishuniversityinegypt",
+    "post_direct_url": "https://www.facebook.com/thebritishuniversityinegypt",
+    "is_social_first": true
+  },
+  {
     "event_id": "tm_the_last_laugh_9908",
     "title": "The Last Laugh",
     "source": "TicketsMarche",
@@ -5172,11 +5426,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 10,
     "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
       "Akram Atef & Mira Wagih (Seated)",
-      "shoulder mri",
-      "New Years Eve party 2026 at Nefertari Pyramids Inn Hotel"
+      "🏜 Saint Catherine Adventure from Cairo in Sinai Egypt"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5215,11 +5469,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 10,
     "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
       "Akram Atef & Mira Wagih (Seated)",
-      "The Last Laugh",
-      "shoulder mri"
+      "The Last Laugh"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5278,14 +5532,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_1091645581",
+    "event_id": "mu_894646755",
     "title": "🏜 Saint Catherine Adventure from Cairo in Sinai Egypt",
     "source": "Meetup",
     "start_date": "2026-12-30T20:00:00",
     "end_date": null,
     "date_display": "Dec 30, 2026 · 08:00 PM",
     "location": "AUC Book Store, Tahrir Square",
-    "city": "Sharm El Sheikh",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/greencampegypt/events/315527697/",
     "ticket_type": "Free",
@@ -5299,9 +5553,13 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
-    "clash_warning": false,
-    "clash_count": 0,
-    "clash_details": [],
+    "clash_warning": true,
+    "clash_count": 10,
+    "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
+      "Akram Atef & Mira Wagih (Seated)",
+      "The Last Laugh"
+    ],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -5383,9 +5641,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "CJC Soma NYE Package"
+      "CJC Soma NYE Package",
+      "Tamer Hosny at COCOYA New Years Eve -1"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5426,9 +5684,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "Tamer Hosny at COCOYA New Years Eve -1"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5510,9 +5768,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5536,7 +5794,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 31 Dec, 2026 - 12:00 AM",
     "location": "Sharkas, Qesm Bolak",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/shoulder-mri/200031200891131",
     "ticket_type": "Registration / Tickets",
@@ -5551,11 +5809,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 13,
     "clash_details": [
-      "Akram Atef & Mira Wagih (Seated)",
-      "The Last Laugh",
-      "New Years Eve party 2026 at Nefertari Pyramids Inn Hotel"
+      "BUE Youth Executive Leadership & Entrepreneurship Forum",
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5613,14 +5871,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_2002069142",
+    "event_id": "mu_1764459699",
     "title": "Wadi Degla Camp in Maadi with night hike🤩✨",
     "source": "Meetup",
     "start_date": "2026-12-31T15:00:00",
     "end_date": null,
     "date_display": "Dec 31, 2026 · 03:00 PM",
     "location": "Maadi",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/greencampegypt/events/317339918/",
     "ticket_type": "Free",
@@ -5635,11 +5893,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 13,
+    "clash_count": 10,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "Akram Atef & Mira Wagih (Seated)",
+      "The Last Laugh"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5656,14 +5914,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_4221744945",
+    "event_id": "mu_1567960568",
     "title": "⛺️ Fayoum camp - one day desert adventure",
     "source": "Meetup",
     "start_date": "2026-12-31T15:00:00",
     "end_date": null,
     "date_display": "Dec 31, 2026 · 03:00 PM",
     "location": "Tahrir Square",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/greencampegypt/events/317064390/",
     "ticket_type": "Free",
@@ -5680,11 +5938,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 13,
+    "clash_count": 10,
     "clash_details": [
       "Improve Your Public Speaking - in Maadi",
-      "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "Akram Atef & Mira Wagih (Seated)",
+      "The Last Laugh"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -5701,7 +5959,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_467911589",
+    "event_id": "mu_131520701",
     "title": "🍂 Madinaty's Social Crew (Ages: 28-40)",
     "source": "Meetup",
     "start_date": "2026-12-31T17:00:00",
@@ -5795,9 +6053,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "city": "Cairo",
     "country": "Egypt",
     "url": "https://www.ticketsmarche.com/event/AGY_9816",
-    "ticket_type": "900.00 EGP",
+    "ticket_type": "1000.00 EGP",
     "organizer": "Ak media",
-    "description": "Al Gomhour Yoghany organized by Ak media. Tickets available on TicketsMarche (900.00 EGP). Venue: Teatro 90.",
+    "description": "Al Gomhour Yoghany organized by Ak media. Tickets available on TicketsMarche (1000.00 EGP). Venue: Teatro 90.",
     "category": "General Event",
     "aiesec_tags": [
       "general"
@@ -5809,9 +6067,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5852,9 +6110,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5895,9 +6153,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5938,9 +6196,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5979,11 +6237,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 10,
     "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
       "Akram Atef & Mira Wagih (Seated)",
-      "The Last Laugh",
-      "shoulder mri"
+      "The Last Laugh"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -5991,6 +6249,49 @@ window.AIESEC_INITIAL_EVENTS = [
     "organizer_linkedin": "company/ticketsmarche",
     "organizer_phone": "16826",
     "proof_url": "https://www.ticketsmarche.com/event/9914",
+    "proof_type": "Ticketsmarche Verified Registry",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
+    "event_id": "tm_Arees-El-Bahr_9925",
+    "title": "Arees El Bahr",
+    "source": "TicketsMarche",
+    "start_date": "2026-12-31T20:00:00",
+    "end_date": null,
+    "date_display": "Dec 31 · 08:00 PM",
+    "location": "Al Anfoushy Theater",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://www.ticketsmarche.com/event/Arees-El-Bahr_9925",
+    "ticket_type": "200.00 EGP",
+    "organizer": "Hona Al Masrah",
+    "description": "Arees El Bahr organized by Hona Al Masrah. Tickets available on TicketsMarche (200.00 EGP). Venue: Al Anfoushy Theater.",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 13,
+    "clash_details": [
+      "BUE Youth Executive Leadership & Entrepreneurship Forum",
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
+    ],
+    "raw_caption": null,
+    "organizer_email": "support@ticketsmarche.com",
+    "organizer_instagram": "ticketsmarche",
+    "organizer_linkedin": "company/ticketsmarche",
+    "organizer_phone": "16826",
+    "proof_url": "https://www.ticketsmarche.com/event/Arees-El-Bahr_9925",
     "proof_type": "Ticketsmarche Verified Registry",
     "is_verified_proof": true,
     "proof_evidence": "Verified Official Announcement Post",
@@ -6024,9 +6325,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -6067,11 +6368,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 10,
     "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
       "Akram Atef & Mira Wagih (Seated)",
-      "The Last Laugh",
-      "shoulder mri"
+      "The Last Laugh"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6114,9 +6415,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 13,
     "clash_details": [
-      "Improve Your Public Speaking - in Maadi",
       "BUE Youth Executive Leadership & Entrepreneurship Forum",
-      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK"
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
@@ -6157,11 +6458,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 10,
     "clash_details": [
+      "Improve Your Public Speaking - in Maadi",
       "Akram Atef & Mira Wagih (Seated)",
-      "The Last Laugh",
-      "shoulder mri"
+      "The Last Laugh"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6185,7 +6486,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 31 Dec, 2026 - 11:00 PM",
     "location": "X8QH+JG8, Al Abageyah, El Mokattam, Cairo Governorate 4410323, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/happy-new-year-party/200031304104118",
     "ticket_type": "Registration / Tickets",
@@ -6202,11 +6503,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 13,
     "clash_details": [
-      "Akram Atef & Mira Wagih (Seated)",
-      "The Last Laugh",
-      "shoulder mri"
+      "BUE Youth Executive Leadership & Entrepreneurship Forum",
+      "NYE-1 Lammet Stella: Chiati | Nadia Boulif | Shaarany | ThatGirl SherryK",
+      "CJC Soma NYE Package"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6245,10 +6546,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 2,
     "clash_details": [
-      "القاهره, ‏القاهرة‏، ‏محافظة القاهرة‏، ‏مصر‏",
-      "NAIJA IN CAIRO FESTIVAL27",
       "OB SPORT"
     ],
     "raw_caption": null,
@@ -6272,8 +6571,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "start_date": "2027-01-01T10:00:00",
     "end_date": null,
     "date_display": "Fri, 01 Jan, 2027 - 10:00 AM",
-    "location": "Giza, Egypt",
-    "city": "Giza",
+    "location": "Cairo, Egypt",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/بدايه-موسم-2026-2027/200030973486113",
     "ticket_type": "Registration / Tickets",
@@ -6288,11 +6587,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 2,
     "clash_details": [
-      "NAIJA IN CAIRO FESTIVAL27",
-      "معرض الكتاب ارض المعارض التجمع الخامس",
-      "OB SPORT"
+      "NAIJA IN CAIRO FESTIVAL27"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6331,10 +6628,8 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 2,
     "clash_details": [
-      "القاهره, ‏القاهرة‏، ‏محافظة القاهرة‏، ‏مصر‏",
-      "NAIJA IN CAIRO FESTIVAL27",
       "معرض الكتاب ارض المعارض التجمع الخامس"
     ],
     "raw_caption": null,
@@ -6400,7 +6695,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 02 Jan, 2027 - 11:00 PM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/naija-in-cairo-festival27/200031184778222",
     "ticket_type": "Registration / Tickets",
@@ -6415,11 +6710,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 4,
+    "clash_count": 2,
     "clash_details": [
-      "القاهره, ‏القاهرة‏، ‏محافظة القاهرة‏، ‏مصر‏",
-      "معرض الكتاب ارض المعارض التجمع الخامس",
-      "OB SPORT"
+      "القاهره, ‏القاهرة‏، ‏محافظة القاهرة‏، ‏مصر‏"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6439,7 +6732,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "event_id": "fb_paradox_summit_assiut_2026",
     "title": "مؤتمر Paradox للقيادات الشبابية وريادة الأعمال بصعيد مصر",
     "source": "Facebook Events",
-    "start_date": "2027-01-03T09:11:27.651059",
+    "start_date": "2027-01-03T19:30:50.931855",
     "end_date": null,
     "date_display": "Jan 03, 2027 · 11:00 AM",
     "location": "قاعة المؤتمرات الكبرى، أسيوط، صعيد مصر",
@@ -6480,7 +6773,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "event_id": "fb_modern_academy_fair_2026",
     "title": "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
     "source": "Facebook Events",
-    "start_date": "2027-01-04T09:11:33.090215",
+    "start_date": "2027-01-04T19:30:56.341377",
     "end_date": null,
     "date_display": "Jan 04, 2027 · 09:00 AM",
     "location": "Modern Academy Campus, Maadi, Cairo",
@@ -6503,10 +6796,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Booth Booking & Direct Lead Generation for Global Talent / Teacher",
     "parallel_org": "Student Union",
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 4,
     "clash_details": [
       "The GrEEK Campus Open Startup Hub & Youth Co-Working Day",
-      "GDG Cairo Student Developer Meetup & Tech Sessions"
+      "GDG Cairo Student Developer Meetup & Tech Sessions",
+      "Preparatory Workshop for the Egyptian Ministry of Foreign Affairs Qualifying Examination"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6526,7 +6820,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "event_id": "ig_the_greek_campus_open_hub",
     "title": "The GrEEK Campus Open Startup Hub & Youth Co-Working Day",
     "source": "Instagram Feeds",
-    "start_date": "2027-01-05T09:11:33.090331",
+    "start_date": "2027-01-05T19:30:56.341490",
     "end_date": null,
     "date_display": "Jan 05, 2027 · 12:00 PM",
     "location": "The Greek Campus, 28 Falaki St, Bab El Louk, Downtown Cairo",
@@ -6548,10 +6842,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Campus Outreach: Engage Student Attendees & Student Union Partners",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 4,
     "clash_details": [
       "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
-      "GDG Cairo Student Developer Meetup & Tech Sessions"
+      "GDG Cairo Student Developer Meetup & Tech Sessions",
+      "Preparatory Workshop for the Egyptian Ministry of Foreign Affairs Qualifying Examination"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6568,7 +6863,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": true
   },
   {
-    "event_id": "mu_297879691",
+    "event_id": "mu_2924944096",
     "title": "Online German (A2-B1) | Games & Story Making",
     "source": "Meetup",
     "start_date": "2027-01-06T14:00:00",
@@ -6694,7 +6989,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "event_id": "ig_gdg_cairo_devfest",
     "title": "GDG Cairo Student Developer Meetup & Tech Sessions",
     "source": "Instagram Feeds",
-    "start_date": "2027-01-08T09:11:33.090353",
+    "start_date": "2027-01-08T19:30:56.341515",
     "end_date": null,
     "date_display": "Jan 08, 2027 · 04:00 PM",
     "location": "Creativa Innovation Hub, Sultan Hussein Kamel Palace, Heliopolis, Cairo",
@@ -6717,10 +7012,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Partner Outreach with Google Developer Group (GDG): Joint Activation / PR Collaboration",
     "parallel_org": "Google Developer Group (GDG)",
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 4,
     "clash_details": [
       "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
-      "The GrEEK Campus Open Startup Hub & Youth Co-Working Day"
+      "The GrEEK Campus Open Startup Hub & Youth Co-Working Day",
+      "Preparatory Workshop for the Egyptian Ministry of Foreign Affairs Qualifying Examination"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6744,7 +7040,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 10 Jan, 2027 - 09:00 AM",
     "location": "BUE ( The British University in Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/preparatory-workshop-for-the-egyptian-ministry-of-foreign-affairs-qualifying-examination/200031259340539",
     "ticket_type": "Registration / Tickets",
@@ -6762,9 +7058,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 2,
+    "clash_count": 4,
     "clash_details": [
-      "Inspire Toastmasters Club Meeting"
+      "ملتقى التوظيف السنوي للأكاديمية الحديثة للعلوم والتكنولوجيا",
+      "The GrEEK Campus Open Startup Hub & Youth Co-Working Day",
+      "GDG Cairo Student Developer Meetup & Tech Sessions"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6784,7 +7082,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "event_id": "ig_entreprenelle_skills_masterclass",
     "title": "Entreprenelle Female Leaders & Youth Skills Masterclass",
     "source": "Instagram Feeds",
-    "start_date": "2027-01-11T09:11:33.090363",
+    "start_date": "2027-01-11T19:30:56.341527",
     "end_date": null,
     "date_display": "Jan 11, 2027 · 01:00 PM",
     "location": "The Greek Campus, Downtown Cairo",
@@ -6806,11 +7104,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
+      "Sekhem Grand Launch",
       "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-      "Youth Speak Forum Egypt 2026",
-      "Denimsandjeans Egypt 2027 | 3rd Edition"
+      "th Practical Approach to Renal and Organ Transplantation Immunology"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6851,11 +7149,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Low Priority B2C / Evaluate solely for B2B Corporate Sponsorship",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
       "Entreprenelle Female Leaders & Youth Skills Masterclass",
-      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-      "Youth Speak Forum Egypt 2026"
+      "Sekhem Grand Launch",
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6898,11 +7196,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
       "Entreprenelle Female Leaders & Youth Skills Masterclass",
-      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-      "Youth Speak Forum Egypt 2026"
+      "Sekhem Grand Launch",
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -6919,52 +7217,6 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "fb_club_de_la_salle_medical_2026",
-    "title": "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-    "source": "Facebook Events",
-    "start_date": "2027-01-13T09:11:33.090319",
-    "end_date": null,
-    "date_display": "Jan 13, 2027 · 10:00 AM",
-    "location": "Club De La Salle, Daher, Cairo",
-    "city": "Cairo",
-    "country": "Egypt",
-    "url": "https://ifmsa.eg/",
-    "ticket_type": "Free Student Enrollment",
-    "organizer": "Club De La Salle Medical Student Committee & IFMSA Egypt",
-    "description": "برنامج تدريبي متقدم يستهدف طلاب كليات الطب والصيدلة والتمريض بمختلف الجامعات المصرية. يركز على مهارات التواصل مع المرضى، الإسعافات الأولية المتقدمة، وإدارة الفرق الطبية التطوعية في القوافل العلاجية.",
-    "category": "Youth Leadership & Skills Workshops",
-    "aiesec_tags": [
-      "workshop",
-      "skills",
-      "leadership",
-      "development"
-    ],
-    "b2c_score": 7.5,
-    "b2c_priority": "MEDIUM",
-    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 6,
-    "clash_details": [
-      "Entreprenelle Female Leaders & Youth Skills Masterclass",
-      "Youth Speak Forum Egypt 2026",
-      "Denimsandjeans Egypt 2027 | 3rd Edition"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://ifmsa.eg/",
-    "proof_type": "Direct Social Announcement Post",
-    "is_verified_proof": true,
-    "proof_evidence": "Direct announcement post verified via Facebook Events",
-    "registration_url": "https://ifmsa.eg/",
-    "organizer_profile_url": "https://ifmsa.eg/",
-    "post_direct_url": "https://ifmsa.eg/",
-    "is_social_first": true
-  },
-  {
     "event_id": "ae_200031089849424",
     "title": "Sekhem Grand Launch",
     "source": "AllEvents",
@@ -6972,7 +7224,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 13 Jan, 2027 - 05:00 PM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/sekhem-grand-launch/200031089849424",
     "ticket_type": "Registration / Tickets",
@@ -6987,11 +7239,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
-      "th Practical Approach to Renal and Organ Transplantation Immunology",
-      "NCSC Phase 1 Course  Cairo  14-16 Jan 2027   NCSC  1",
-      "Laura Goffman - Aramcos Medical Experiments in Eastern Arabia"
+      "Entreprenelle Female Leaders & Youth Skills Masterclass",
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
+      "th Practical Approach to Renal and Organ Transplantation Immunology"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7030,11 +7282,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 2,
     "clash_details": [
-      "Sekhem Grand Launch",
-      "th Practical Approach to Renal and Organ Transplantation Immunology",
-      "NCSC Phase 1 Course  Cairo  14-16 Jan 2027   NCSC  1"
+      "Egypt Azure Community— TBD"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7051,6 +7301,52 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "fb_club_de_la_salle_medical_2026",
+    "title": "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
+    "source": "Facebook Events",
+    "start_date": "2027-01-13T19:30:56.341475",
+    "end_date": null,
+    "date_display": "Jan 13, 2027 · 10:00 AM",
+    "location": "Club De La Salle, Daher, Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://ifmsa.eg/",
+    "ticket_type": "Free Student Enrollment",
+    "organizer": "Club De La Salle Medical Student Committee & IFMSA Egypt",
+    "description": "برنامج تدريبي متقدم يستهدف طلاب كليات الطب والصيدلة والتمريض بمختلف الجامعات المصرية. يركز على مهارات التواصل مع المرضى، الإسعافات الأولية المتقدمة، وإدارة الفرق الطبية التطوعية في القوافل العلاجية.",
+    "category": "Youth Leadership & Skills Workshops",
+    "aiesec_tags": [
+      "workshop",
+      "skills",
+      "leadership",
+      "development"
+    ],
+    "b2c_score": 7.5,
+    "b2c_priority": "MEDIUM",
+    "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 10,
+    "clash_details": [
+      "Entreprenelle Female Leaders & Youth Skills Masterclass",
+      "Sekhem Grand Launch",
+      "th Practical Approach to Renal and Organ Transplantation Immunology"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://ifmsa.eg/",
+    "proof_type": "Direct Social Announcement Post",
+    "is_verified_proof": true,
+    "proof_evidence": "Direct announcement post verified via Facebook Events",
+    "registration_url": "https://ifmsa.eg/",
+    "organizer_profile_url": "https://ifmsa.eg/",
+    "post_direct_url": "https://ifmsa.eg/",
+    "is_social_first": true
+  },
+  {
     "event_id": "ae_200031184776815",
     "title": "th Practical Approach to Renal and Organ Transplantation Immunology",
     "source": "AllEvents",
@@ -7058,7 +7354,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 14 Jan, 2027 - 08:00 AM",
     "location": "Novotel Cairo Airport (Po Box 8 Cairo Airport, Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/th-practical-approach-to-renal-and-organ-transplantation-immunology/200031184776815",
     "ticket_type": "Registration / Tickets",
@@ -7073,11 +7369,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
+      "Entreprenelle Female Leaders & Youth Skills Masterclass",
       "Sekhem Grand Launch",
-      "NCSC Phase 1 Course  Cairo  14-16 Jan 2027   NCSC  1",
-      "Laura Goffman - Aramcos Medical Experiments in Eastern Arabia"
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7101,7 +7397,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 14 Jan, 2027 - 09:00 AM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/ncsc-phase-1-course-cairo-14-16-jan-2027-دورة-ncsc-المرحلة-1/200031290378022",
     "ticket_type": "Registration / Tickets",
@@ -7119,11 +7415,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
+      "Entreprenelle Female Leaders & Youth Skills Masterclass",
       "Sekhem Grand Launch",
-      "th Practical Approach to Renal and Organ Transplantation Immunology",
-      "Laura Goffman - Aramcos Medical Experiments in Eastern Arabia"
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7140,10 +7436,53 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
+    "event_id": "ae_200031122623047",
+    "title": "Laura Goffman - Aramcos Medical Experiments in Eastern Arabia",
+    "source": "AllEvents",
+    "start_date": "2027-01-14T18:00:00",
+    "end_date": null,
+    "date_display": "Thu, 14 Jan, 2027 - 06:00 PM",
+    "location": "NVIC - Netherlands-Flemish Institute in Cairo",
+    "city": "Cairo",
+    "country": "Egypt",
+    "url": "https://allevents.in/cairo/laura-goffman-aramcos-medical-experiments-in-eastern-arabia/200031122623047",
+    "ticket_type": "Registration / Tickets",
+    "organizer": "AllEvents Organizer",
+    "description": "",
+    "category": "General Event",
+    "aiesec_tags": [
+      "general"
+    ],
+    "b2c_score": 4.0,
+    "b2c_priority": "LOW",
+    "recommended_action": "General Monitoring for potential youth presence",
+    "parallel_org": null,
+    "clash_warning": true,
+    "clash_count": 10,
+    "clash_details": [
+      "Entreprenelle Female Leaders & Youth Skills Masterclass",
+      "Sekhem Grand Launch",
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
+    ],
+    "raw_caption": null,
+    "organizer_email": null,
+    "organizer_instagram": null,
+    "organizer_linkedin": null,
+    "organizer_phone": null,
+    "proof_url": "https://allevents.in/cairo/laura-goffman-aramcos-medical-experiments-in-eastern-arabia/200031122623047",
+    "proof_type": "Official Organizer Announcement",
+    "is_verified_proof": true,
+    "proof_evidence": "Verified Official Announcement Post",
+    "registration_url": null,
+    "organizer_profile_url": null,
+    "post_direct_url": null,
+    "is_social_first": false
+  },
+  {
     "event_id": "ig_youth_speak_forum_egypt",
     "title": "Youth Speak Forum Egypt 2026",
     "source": "Instagram Feeds",
-    "start_date": "2027-01-14T09:11:33.090344",
+    "start_date": "2027-01-14T19:30:56.341503",
     "end_date": null,
     "date_display": "Jan 14, 2027 · 10:00 AM",
     "location": "The American University in Cairo (AUC Tahrir Square), Downtown Cairo",
@@ -7165,11 +7504,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major National Activation: Deploy Chapter Delegation, Booth Presence & Global Volunteer Recruitment",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
       "Entreprenelle Female Leaders & Youth Skills Masterclass",
-      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-      "Denimsandjeans Egypt 2027 | 3rd Edition"
+      "Sekhem Grand Launch",
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
     ],
     "raw_caption": null,
     "organizer_email": "contact@eventradar.eg",
@@ -7186,53 +7525,10 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": true
   },
   {
-    "event_id": "ae_200031122623047",
-    "title": "Laura Goffman - Aramcos Medical Experiments in Eastern Arabia",
-    "source": "AllEvents",
-    "start_date": "2027-01-14T18:00:00",
-    "end_date": null,
-    "date_display": "Thu, 14 Jan, 2027 - 06:00 PM",
-    "location": "NVIC - Netherlands-Flemish Institute in Cairo",
-    "city": "Giza",
-    "country": "Egypt",
-    "url": "https://allevents.in/cairo/laura-goffman-aramcos-medical-experiments-in-eastern-arabia/200031122623047",
-    "ticket_type": "Registration / Tickets",
-    "organizer": "AllEvents Organizer",
-    "description": "",
-    "category": "General Event",
-    "aiesec_tags": [
-      "general"
-    ],
-    "b2c_score": 4.0,
-    "b2c_priority": "LOW",
-    "recommended_action": "General Monitoring for potential youth presence",
-    "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 6,
-    "clash_details": [
-      "Sekhem Grand Launch",
-      "th Practical Approach to Renal and Organ Transplantation Immunology",
-      "NCSC Phase 1 Course  Cairo  14-16 Jan 2027   NCSC  1"
-    ],
-    "raw_caption": null,
-    "organizer_email": null,
-    "organizer_instagram": null,
-    "organizer_linkedin": null,
-    "organizer_phone": null,
-    "proof_url": "https://allevents.in/cairo/laura-goffman-aramcos-medical-experiments-in-eastern-arabia/200031122623047",
-    "proof_type": "Official Organizer Announcement",
-    "is_verified_proof": true,
-    "proof_evidence": "Verified Official Announcement Post",
-    "registration_url": null,
-    "organizer_profile_url": null,
-    "post_direct_url": null,
-    "is_social_first": false
-  },
-  {
     "event_id": "fb_suez_canal_univ_conf_2026",
     "title": "The Tenth International Student & Scientific Conference of Suez Canal University",
     "source": "Facebook Events",
-    "start_date": "2027-01-15T09:11:33.090295",
+    "start_date": "2027-01-15T19:30:56.341448",
     "end_date": null,
     "date_display": "Jan 15, 2027 · 09:00 AM",
     "location": "Suez Canal University Grand Conference Complex",
@@ -7279,7 +7575,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 15 Jan, 2027 - 08:00 PM",
     "location": "Gamal Abd El naser, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/practical-nutrition-course/200030896524523",
     "ticket_type": "Registration / Tickets",
@@ -7297,11 +7593,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 10,
     "clash_details": [
+      "Entreprenelle Female Leaders & Youth Skills Masterclass",
       "Sekhem Grand Launch",
-      "th Practical Approach to Renal and Organ Transplantation Immunology",
-      "NCSC Phase 1 Course  Cairo  14-16 Jan 2027   NCSC  1"
+      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7318,14 +7614,14 @@ window.AIESEC_INITIAL_EVENTS = [
     "is_social_first": false
   },
   {
-    "event_id": "mu_2688617082",
+    "event_id": "mu_3442415745",
     "title": "Egypt Azure Community— TBD",
     "source": "Meetup",
     "start_date": "2027-01-16T17:00:00",
     "end_date": null,
     "date_display": "Jan 16, 2027 · 05:00 PM",
     "location": "TBA",
-    "city": "Cairo",
+    "city": "Giza",
     "country": "Egypt",
     "url": "https://www.meetup.com/egyptazurecommunity/events/317052210/",
     "ticket_type": "Free",
@@ -7342,11 +7638,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Workshop Attendee Outreach & Digital Flyer Drops",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 6,
+    "clash_count": 2,
     "clash_details": [
-      "Entreprenelle Female Leaders & Youth Skills Masterclass",
-      "برنامج التدريب الطبي الطلابي الخامس - 'الومضة الخامسة' 2026",
-      "Youth Speak Forum Egypt 2026"
+      "Egypt International Boat Show"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7409,7 +7703,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "event_id": "fb_eage26_conference",
     "title": "e-AGE26 - المؤتمر السنوي السادس عشر للمنظمة العربية لشبكات البحث العلمي والتعليم",
     "source": "Facebook Events",
-    "start_date": "2027-01-18T09:11:34.456001",
+    "start_date": "2027-01-18T19:30:59.176857",
     "end_date": null,
     "date_display": "Jan 18, 2027 · 09:30 AM",
     "location": "Bibliotheca Alexandrina & Alexandria University Conference Center",
@@ -7455,7 +7749,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 20 Jan, 2027 - 01:00 PM",
     "location": "معرض الكتاب ارض المعارض التجمع الخامس",
-    "city": "Giza",
+    "city": "New Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/احتفال-بكتاب-الألمانية-للمبتدئين-العرب-lbc-deutsch-abenteuer-a1/200031196615909",
     "ticket_type": "Registration / Tickets",
@@ -7469,13 +7763,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 8,
-    "clash_details": [
-      "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Robotics and Artificial Intelligence for Children Course",
-      "Junior Programmer Certification Course (Basic Level)"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -7498,7 +7788,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 21 Jan, 2027 - 08:00 AM",
     "location": "أكاديمية الأميرة فاطمة للتدريب الطبي",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-american-society-of-maxillofacial-surgeons-official-advanced-course-asms2027/200030292162928",
     "ticket_type": "Registration / Tickets",
@@ -7515,11 +7805,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 6,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
       "Robotics and Artificial Intelligence for Children Course",
-      "Junior Programmer Certification Course (Basic Level)"
+      "Junior Programmer Certification Course (Basic Level)",
+      "IFS Level 1 Training Egypt - 2027 Hybrid - 1687"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7597,11 +7887,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 2,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
-      "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Robotics and Artificial Intelligence for Children Course"
+      "General English Language (January 2027)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7664,7 +7952,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 24 Jan, 2027 - 09:30 AM",
     "location": "BUE ( The British University in Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/robotics-and-artificial-intelligence-for-children-course/200031142529520",
     "ticket_type": "Registration / Tickets",
@@ -7682,11 +7970,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 6,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
       "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Junior Programmer Certification Course (Basic Level)"
+      "Junior Programmer Certification Course (Basic Level)",
+      "IFS Level 1 Training Egypt - 2027 Hybrid - 1687"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7710,7 +7998,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 24 Jan, 2027 - 09:30 AM",
     "location": "BUE ( The British University in Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/junior-programmer-certification-course-basic-level/200031177406432",
     "ticket_type": "Registration / Tickets",
@@ -7728,11 +8016,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 6,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
       "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Robotics and Artificial Intelligence for Children Course"
+      "Robotics and Artificial Intelligence for Children Course",
+      "IFS Level 1 Training Egypt - 2027 Hybrid - 1687"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7756,7 +8044,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 24 Jan, 2027 - 10:00 AM",
     "location": "Rakhawy Institute for Training and Research",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/ifs-level-1-training-egypt-2027-hybrid-1687/200030896497650",
     "ticket_type": "Registration / Tickets",
@@ -7774,11 +8062,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 6,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
       "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Robotics and Artificial Intelligence for Children Course"
+      "Robotics and Artificial Intelligence for Children Course",
+      "Junior Programmer Certification Course (Basic Level)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7802,7 +8090,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 24 Jan, 2027 - 10:00 AM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/manufacturing-kpis/200031298324903",
     "ticket_type": "Registration / Tickets",
@@ -7817,11 +8105,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 6,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
       "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Robotics and Artificial Intelligence for Children Course"
+      "Robotics and Artificial Intelligence for Children Course",
+      "Junior Programmer Certification Course (Basic Level)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7860,11 +8148,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 8,
+    "clash_count": 2,
     "clash_details": [
-      "LBC Deutsch Abenteuer A1",
-      "The American Society of Maxillofacial Surgeons Official Advanced Course \"ASMS2027\"",
-      "Robotics and Artificial Intelligence for Children Course"
+      "English for Young Learners (January 2027)"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7888,7 +8174,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Tue, 26 Jan, 2027 - 09:00 AM",
     "location": "Almaza, Al Qahirah, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/balanced-body-international-pilates-education-hosted-by-tonus-club/200031278987122",
     "ticket_type": "Registration / Tickets",
@@ -7905,11 +8191,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring (Social / Leisure)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Eco Art Studio for Kids Workshop",
       "AI Agents for Your Own Purpose Course",
-      "Oliver The Musical S4 By Fabrica"
+      "HAPPE2027"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7933,7 +8219,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Tue, 26 Jan, 2027 - 10:00 AM",
     "location": "BUE ( The British University in Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/eco-art-studio-for-kids-workshop/200031171348647",
     "ticket_type": "Registration / Tickets",
@@ -7951,11 +8237,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "AI Agents for Your Own Purpose Course",
-      "Oliver The Musical S4 By Fabrica"
+      "HAPPE2027"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -7979,7 +8265,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 27 Jan, 2027 - 05:00 PM",
     "location": "BUE ( The British University in Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/ai-agents-for-your-own-purpose-course/200031167288806",
     "ticket_type": "Registration / Tickets",
@@ -7997,11 +8283,11 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "Eco Art Studio for Kids Workshop",
-      "Oliver The Musical S4 By Fabrica"
+      "HAPPE2027"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8039,13 +8325,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 9,
-    "clash_details": [
-      "Balanced Body international Pilates Education hosted by Tonus Club",
-      "Eco Art Studio for Kids Workshop",
-      "AI Agents for Your Own Purpose Course"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": "support@ticketsmarche.com",
     "organizer_instagram": "ticketsmarche",
@@ -8068,7 +8350,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 28 Jan, 2027 - 09:00 AM",
     "location": "قاعة مؤتمرات اﻷزهر",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/happe2027/200031136880044",
     "ticket_type": "Registration / Tickets",
@@ -8083,7 +8365,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "Eco Art Studio for Kids Workshop",
@@ -8111,7 +8393,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 28 Jan, 2027 - 12:00 PM",
     "location": "Hilton Cairo Grand Nile (Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/23rd-international-congress-and-workshop-of-the-egyptian-society-of-laparoscopic-surgery-esls-2027/200030857189627",
     "ticket_type": "Registration / Tickets",
@@ -8128,7 +8410,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "Eco Art Studio for Kids Workshop",
@@ -8156,7 +8438,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 29 Jan, 2027 - 06:30 PM",
     "location": "Cairo International Convention Centre",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/agri-expo/3700031210170822",
     "ticket_type": "Registration / Tickets",
@@ -8171,7 +8453,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "Eco Art Studio for Kids Workshop",
@@ -8199,7 +8481,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 30 Jan, 2027 - 09:00 AM",
     "location": "Sofitel Cairo Nile El Gezirah",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/منتدى-مصر-الـدولي-للز-يتون-egypt-olive-business-forumandexpo/200031302488822",
     "ticket_type": "Registration / Tickets",
@@ -8218,7 +8500,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Major Campus Activation: Deploy Chapter Delegation, Booth Presence & Recruit University Students",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "Eco Art Studio for Kids Workshop",
@@ -8287,7 +8569,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 31 Jan, 2027 - 06:30 PM",
     "location": "Royal Maxim Palace Kempinski Cairo",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/edugate-cairo/3700031069996723",
     "ticket_type": "Registration / Tickets",
@@ -8302,7 +8584,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 9,
+    "clash_count": 8,
     "clash_details": [
       "Balanced Body international Pilates Education hosted by Tonus Club",
       "Eco Art Studio for Kids Workshop",
@@ -8330,7 +8612,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 01 Feb, 2027 - 12:00 AM",
     "location": "Kempinski Palace Cairo Ring Rd, Second New Cairo, Cairo Governorate 11477",
-    "city": "Giza",
+    "city": "New Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/edugate-cairo-20th-edition-international-universities-fair-tickets/80001323154858",
     "ticket_type": "Free",
@@ -8344,12 +8626,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "EDUGATE 20th",
-      "Conversation Hub for Teens Course"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -8372,7 +8651,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 01 Feb, 2027 - 10:00 AM",
     "location": "Al Manara International Conference Center, El-Moshir Tantawy Axis, Al Hay Al Asher, Nasr City, Egypt",
-    "city": "Giza",
+    "city": "Tanta",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/edugate-20th/80003570507187",
     "ticket_type": "Registration / Tickets",
@@ -8386,12 +8665,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "General Monitoring for potential youth presence",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 3,
-    "clash_details": [
-      "EDUGATE Cairo 20th Edition  International Universities Fair",
-      "Conversation Hub for Teens Course"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -8414,7 +8690,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 01 Feb, 2027 - 06:00 PM",
     "location": "BUE ( The British University in Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/conversation-hub-for-teens-course/200031237945157",
     "ticket_type": "Registration / Tickets",
@@ -8432,10 +8708,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "recommended_action": "Speaker Outreach, Workshop Co-hosting & Youth Leadership Presentation",
     "parallel_org": null,
     "clash_warning": true,
-    "clash_count": 3,
+    "clash_count": 2,
     "clash_details": [
-      "EDUGATE Cairo 20th Edition  International Universities Fair",
-      "EDUGATE 20th"
+      "MISRE Health & Beauty"
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -8541,7 +8816,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 11 Feb, 2027 - 06:30 PM",
     "location": "Ramses Hilton",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/international-conference-on-environment-and-natural-science/3700031004312145",
     "ticket_type": "Registration / Tickets",
@@ -8584,7 +8859,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 17 Feb, 2027 - 06:00 AM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-ultimate-egypt-experience-cairo-to-luxor-co-ed-trip/200031104866504",
     "ticket_type": "Registration / Tickets",
@@ -8703,7 +8978,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 04 Mar, 2027 - 07:00 AM",
     "location": "17 (A) Obour Buldings, Salah Salem Road, Cairo, Cairo Governorate, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/luxor-derma-2027/200031066418446",
     "ticket_type": "Registration / Tickets",
@@ -8719,11 +8994,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "LOW",
     "recommended_action": "Do Not Deploy (Niche Clinical Target - Incompatible with Youth B2C)",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 2,
-    "clash_details": [
-      "Usui Holy Fire 3 Reiki Level I and II - live in Egypt with Jules Davis"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -8945,7 +9218,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 17 Mar, 2027 - 08:00 AM",
     "location": "InterContinental Cairo Semiramis",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/egyptian-motility-summit/200031290443215",
     "ticket_type": "Registration / Tickets",
@@ -8990,7 +9263,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 18 Mar, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/nilly-kids-fashion-exhibition/3700031097652929",
     "ticket_type": "Registration / Tickets",
@@ -9032,7 +9305,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 21 Mar, 2027 - 12:00 PM",
     "location": "Cairo",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/cairo-study-trip/200030896510736",
     "ticket_type": "Registration / Tickets",
@@ -9074,7 +9347,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 25 Mar, 2027 - 09:00 AM",
     "location": "El Manteka 8th, Qesm 1st Nasr City",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-5th-conference-of-ent-clinic-egypt/200030023277626",
     "ticket_type": "Registration / Tickets",
@@ -9115,7 +9388,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 25 Mar, 2027 - 10:00 AM",
     "location": "Cairo, Egypt",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/84-cairo/200031206261407",
     "ticket_type": "Registration / Tickets",
@@ -9156,7 +9429,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 29 Mar, 2027 - 09:00 AM",
     "location": "Triumph Luxury Hotel",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-39th-annual-conference-of-the-dermatology-venereology-and-andrology-department/200030896496243",
     "ticket_type": "Registration / Tickets",
@@ -9175,7 +9448,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "clash_warning": true,
     "clash_count": 2,
     "clash_details": [
-      "International Smart Leadership Summit 2027"
+      "THIS IS YOUR SIGN. EGYPT IS CALLING."
     ],
     "raw_caption": null,
     "organizer_email": null,
@@ -9199,7 +9472,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 01 Apr, 2027 - 09:00 PM",
     "location": "Helnan Landmark New Cairo",
-    "city": "Giza",
+    "city": "New Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/international-smart-leadership-summit-2027/200030896506823",
     "ticket_type": "Registration / Tickets",
@@ -9216,11 +9489,9 @@ window.AIESEC_INITIAL_EVENTS = [
     "b2c_priority": "HIGH",
     "recommended_action": "Major National Activation: Deploy Chapter Delegation, Booth Presence & Global Volunteer Recruitment",
     "parallel_org": null,
-    "clash_warning": true,
-    "clash_count": 2,
-    "clash_details": [
-      "the 39th Annual Conference of the Dermatology Venereology and Andrology Department"
-    ],
+    "clash_warning": false,
+    "clash_count": 0,
+    "clash_details": [],
     "raw_caption": null,
     "organizer_email": null,
     "organizer_instagram": null,
@@ -9284,7 +9555,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 10 Apr, 2027 - 08:00 AM",
     "location": "Hilton Cairo Grand Nile (Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/egyptian-society-of-womens-health-eswh-2027/200031228267122",
     "ticket_type": "Registration / Tickets",
@@ -9365,7 +9636,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 17 Apr, 2027 - 12:00 PM",
     "location": "Kempinski Nile Hotel Cairo",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/worldview-education-fair-cairo-egypt/200031104866404",
     "ticket_type": "Registration / Tickets",
@@ -9409,7 +9680,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sat, 17 Apr, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/watrex-expo/3700031020937216",
     "ticket_type": "Registration / Tickets",
@@ -9450,7 +9721,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 21 Apr, 2027 - 10:00 AM",
     "location": "CICC - Cairo International Conference Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/petzoo-africa/200030896503207",
     "ticket_type": "Registration / Tickets",
@@ -9492,7 +9763,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Fri, 23 Apr, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/egy-beauty-africa/3700031047656846",
     "ticket_type": "Registration / Tickets",
@@ -9534,7 +9805,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 25 Apr, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/cafex/3700030978519756",
     "ticket_type": "Registration / Tickets",
@@ -9654,7 +9925,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 20 May, 2027 - 11:00 AM",
     "location": "فندق انتركونتيننتال سيتي ستارز القاهرة",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/الدورة-الأولى-للمؤتمر-العام-للمنتدى-العربي-لكفاءة-القدرة-والطاقة-والاستدامةpees-af/200030896503408",
     "ticket_type": "Registration / Tickets",
@@ -9695,7 +9966,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 23 May, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/hvacr-egypt-expo-ashrae-cairo/3700031051632916",
     "ticket_type": "Registration / Tickets",
@@ -9855,7 +10126,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Mon, 31 May, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/food-ingredients-africa/3700031090660649",
     "ticket_type": "Registration / Tickets",
@@ -9896,7 +10167,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Thu, 03 Jun, 2027 - 09:00 AM",
     "location": "Hilton Cairo Grand Nile (Cairo, Cairo Governorate, Egypt)",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/epic-2027-the-7th-annual-conference/200030471346618",
     "ticket_type": "Registration / Tickets",
@@ -9978,7 +10249,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 09 Jun, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/workspace-expo/3700031131826707",
     "ticket_type": "Registration / Tickets",
@@ -10021,7 +10292,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Wed, 09 Jun, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-design-show-egypt/3700031060624351",
     "ticket_type": "Registration / Tickets",
@@ -10103,7 +10374,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 13 Jun, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/the-big-5-construct-egypt/3700031048713837",
     "ticket_type": "Registration / Tickets",
@@ -10146,7 +10417,7 @@ window.AIESEC_INITIAL_EVENTS = [
     "end_date": null,
     "date_display": "Sun, 13 Jun, 2027 - 06:30 PM",
     "location": "Egypt International Exhibition Center",
-    "city": "Giza",
+    "city": "Cairo",
     "country": "Egypt",
     "url": "https://allevents.in/cairo/egypt-infrastructure-and-water-expo/3700031102523536",
     "ticket_type": "Registration / Tickets",
